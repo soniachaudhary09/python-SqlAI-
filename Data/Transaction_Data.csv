@@ -1,0 +1,1235 @@
+transaction_id,txn_datetime,customer_id,merchant,payment_method,bank,city,amount,status,settlement_status
+TXN100332,2026-07-01 03:11:07,CUST1091,Myntra,Wallet,ICICI,Delhi,1381.77,Success,Settled
+TXN100333,2026-07-01 03:12:27,CUST1091,Myntra,Wallet,ICICI,Delhi,1381.77,Success,Settled
+TXN100313,2026-07-01 06:48:48,CUST1252,Reliance Digital,UPI,SBI,Jaipur,332.21,Success,Settled
+TXN100831,2026-07-01 17:13:46,CUST1170,Reliance Digital,Wallet,PNB,Chennai,217.27,Success,Settled
+TXN100401,2026-07-01 20:12:53,CUST1300,Ola,Credit Card,Kotak,Bengaluru,1120.15,Success,Settled
+TXN100158,2026-07-02 00:28:20,CUST1271,Zomato,Credit Card,HDFC,Jaipur,87.37,Success,Settled
+TXN100745,2026-07-02 03:03:17,CUST1167,Myntra,Net Banking,PNB,Bengaluru,1456.47,Success,Unsettled
+TXN101092,2026-07-02 03:44:32,CUST1236,Uber,Wallet,HDFC,Mumbai,1222.77,Failed,Not Applicable
+TXN100897,2026-07-02 09:40:43,CUST1267,Reliance Digital,Wallet,ICICI,Kolkata,8389.46,Success,Settled
+TXN100471,2026-07-02 15:14:00,CUST1186,Swiggy,Debit Card,ICICI,Bengaluru,1030.71,Success,Settled
+TXN100363,2026-07-02 15:26:37,CUST1193,Flipkart,Wallet,ICICI,Kolkata,15691.09,Success,Settled
+TXN100919,2026-07-02 18:33:38,CUST1076,Myntra,Credit Card,Axis,Bengaluru,1105.38,Success,Settled
+TXN100242,2026-07-02 20:02:27,CUST1049,Croma,Debit Card,HDFC,Pune,2899.41,Success,Settled
+TXN100475,2026-07-02 21:24:08,CUST1250,Amazon,UPI,ICICI,Delhi,36264.46,Success,Settled
+TXN100608,2026-07-03 01:17:49,CUST1113,Reliance Digital,Net Banking,ICICI,Jaipur,19393.71,Success,Settled
+TXN100552,2026-07-03 08:53:32,CUST1253,Uber,UPI,SBI,Kolkata,776.58,Success,Settled
+TXN100251,2026-07-03 09:30:41,CUST1287,BigBasket,UPI,Kotak,Bengaluru,655.89,Success,Settled
+TXN100979,2026-07-03 15:09:25,CUST1007,Reliance Digital,Wallet,HDFC,Mumbai,1355.15,Success,Settled
+TXN100300,2026-07-03 16:16:55,CUST1204,BigBasket,Debit Card,ICICI,Chennai,370.67,Failed,Not Applicable
+TXN101190,2026-07-03 17:50:53,CUST1207,Flipkart,UPI,Kotak,Pune,35383.26,Success,Settled
+TXN100074,2026-07-03 17:56:10,CUST1252,Croma,UPI,HDFC,Jaipur,39100.32,Success,Unsettled
+TXN100493,2026-07-03 20:37:21,CUST1256,Uber,UPI,Axis,Delhi,372.75,Success,Settled
+TXN100974,2026-07-04 00:52:50,CUST1299,Ola,UPI,PNB,Chennai,1006.54,Failed,Not Applicable
+TXN100234,2026-07-04 03:35:24,CUST1152,BigBasket,UPI,SBI,Hyderabad,856.77,Success,Settled
+TXN100447,2026-07-04 05:11:14,CUST1020,Flipkart,Wallet,Kotak,Mumbai,442.03,Success,Settled
+TXN100769,2026-07-04 12:29:40,CUST1258,Myntra,UPI,HDFC,Hyderabad,1328.5,Success,Settled
+TXN100149,2026-07-04 12:57:37,CUST1175,Myntra,Wallet,Axis,Pune,504.77,Failed,Not Applicable
+TXN100622,2026-07-04 16:50:24,CUST1067,Uber,UPI,SBI,Delhi,1366.34,Success,Settled
+TXN100700,2026-07-04 19:51:52,CUST1291,Ola,Debit Card,Axis,Jaipur,529.61,Success,Settled
+TXN100701,2026-07-04 19:52:57,CUST1291,Ola,Debit Card,Axis,Jaipur,529.61,Success,Settled
+TXN100062,2026-07-04 22:58:39,CUST1289,BookMyShow,UPI,Axis,Jaipur,279.43,Success,Settled
+TXN100718,2026-07-05 02:12:46,CUST1123,Reliance Digital,UPI,Kotak,Chennai,34451.55,Success,Settled
+TXN101017,2026-07-05 10:55:15,CUST1153,Reliance Digital,Wallet,PNB,Kolkata,367.19,Success,Settled
+TXN100851,2026-07-05 12:18:19,CUST1079,BookMyShow,UPI,Kotak,Chennai,1190.92,Failed,Not Applicable
+TXN100609,2026-07-05 14:27:07,CUST1112,BookMyShow,Debit Card,PNB,Mumbai,192.4,Failed,Not Applicable
+TXN101096,2026-07-05 18:54:25,CUST1208,Ola,Credit Card,SBI,Pune,699.09,Success,Settled
+TXN100570,2026-07-05 20:12:16,CUST1248,Uber,Net Banking,Kotak,Jaipur,1363.14,Success,Settled
+TXN100345,2026-07-05 23:56:13,CUST1251,Flipkart,Net Banking,ICICI,Mumbai,178.12,Success,Settled
+TXN100083,2026-07-06 00:32:20,CUST1011,Zomato,Wallet,PNB,Jaipur,389.65,Success,Settled
+TXN100539,2026-07-06 02:05:33,CUST1119,BookMyShow,UPI,PNB,Delhi,948.4,Success,Settled
+TXN101119,2026-07-06 02:49:03,CUST1199,Flipkart,Wallet,Axis,Bengaluru,28867.94,Success,Settled
+TXN101067,2026-07-06 13:13:17,CUST1282,Uber,UPI,ICICI,Chennai,1013.12,Success,Settled
+TXN101044,2026-07-06 17:28:07,CUST1065,Myntra,UPI,ICICI,Kolkata,259.53,Success,Settled
+TXN100002,2026-07-07 04:07:04,CUST1288,Swiggy,UPI,PNB,Chennai,194.92,Success,Settled
+TXN100470,2026-07-07 07:45:10,CUST1090,Ola,Credit Card,HDFC,Kolkata,560.1,Failed,Not Applicable
+TXN101031,2026-07-07 08:16:29,CUST1266,Swiggy,Wallet,PNB,Hyderabad,97.8,Success,Settled
+TXN101199,2026-07-07 12:15:09,CUST1030,Reliance Digital,Debit Card,HDFC,Kolkata,6537.11,Success,Settled
+TXN101150,2026-07-07 14:48:14,CUST1199,IRCTC,Credit Card,ICICI,Bengaluru,7555.51,Failed,Not Applicable
+TXN101100,2026-07-07 14:50:26,CUST1240,Reliance Digital,Net Banking,Axis,Jaipur,3560.2,Pending,Unsettled
+TXN101101,2026-07-07 14:50:51,CUST1240,Reliance Digital,Net Banking,Axis,Jaipur,3560.2,Pending,Unsettled
+TXN100928,2026-07-07 19:08:11,CUST1279,Zomato,UPI,Axis,Delhi,1471.1,Success,Settled
+TXN100595,2026-07-08 08:27:49,CUST1041,BookMyShow,UPI,PNB,Jaipur,755.91,Success,Settled
+TXN100421,2026-07-08 08:33:46,CUST1037,Zomato,Debit Card,SBI,Jaipur,165.48,Success,Settled
+TXN100845,2026-07-08 10:24:15,CUST1155,Ola,Net Banking,PNB,Jaipur,348.44,Success,Settled
+TXN101162,2026-07-08 10:45:21,CUST1019,IRCTC,Net Banking,PNB,Delhi,125.33,Success,Settled
+TXN101165,2026-07-08 12:52:49,CUST1093,IRCTC,UPI,SBI,Jaipur,565.99,Success,Settled
+TXN100858,2026-07-08 14:08:53,CUST1153,Croma,Credit Card,Kotak,Bengaluru,3514.46,Success,Settled
+TXN100383,2026-07-08 15:38:38,CUST1170,Ola,UPI,HDFC,Delhi,774.75,Success,Unsettled
+TXN100028,2026-07-08 17:12:34,CUST1162,BookMyShow,UPI,SBI,Hyderabad,178.06,Success,Settled
+TXN100772,2026-07-09 03:35:30,CUST1186,Ola,UPI,PNB,Jaipur,211.79,Success,Settled
+TXN100668,2026-07-09 04:49:10,CUST1238,BigBasket,UPI,HDFC,Delhi,1261.8,Success,Settled
+TXN100169,2026-07-09 05:23:21,CUST1030,Croma,UPI,PNB,Chennai,2280.75,Success,Settled
+TXN100860,2026-07-09 11:29:28,CUST1112,Flipkart,Credit Card,Axis,Mumbai,35889.45,Success,Settled
+TXN100224,2026-07-09 14:09:29,CUST1120,IRCTC,Wallet,PNB,Hyderabad,379.22,Success,Unsettled
+TXN101224,2026-07-09 14:12:36,CUST1199,Flipkart,Net Banking,Axis,Delhi,276.45,Success,Settled
+TXN100792,2026-07-09 16:14:07,CUST1068,IRCTC,Wallet,SBI,Kolkata,2100.75,Success,Settled
+TXN100219,2026-07-09 19:03:56,CUST1242,IRCTC,UPI,ICICI,Chennai,308.4,Pending,Unsettled
+TXN100111,2026-07-09 19:19:53,CUST1276,Swiggy,UPI,Axis,Kolkata,498.29,Success,Settled
+TXN100399,2026-07-09 21:20:29,CUST1097,Amazon,UPI,Axis,Pune,4251.72,Success,Settled
+TXN100794,2026-07-09 21:32:07,CUST1159,Reliance Digital,Debit Card,PNB,Mumbai,717.53,Success,Settled
+TXN100929,2026-07-09 23:09:01,CUST1072,Ola,Debit Card,Axis,Hyderabad,1362.65,Success,Settled
+TXN100705,2026-07-10 05:30:43,CUST1048,BigBasket,Net Banking,Kotak,Mumbai,1494.57,Success,Settled
+TXN100866,2026-07-10 06:33:33,CUST1027,Reliance Digital,Debit Card,HDFC,Delhi,658.63,Success,Settled
+TXN101057,2026-07-10 06:55:25,CUST1224,Swiggy,UPI,SBI,Mumbai,259.78,Pending,Unsettled
+TXN100380,2026-07-10 07:30:41,CUST1281,Reliance Digital,UPI,Axis,Bengaluru,131.09,Success,Settled
+TXN100746,2026-07-10 10:52:32,CUST1196,Reliance Digital,UPI,Axis,Jaipur,31033.0,Failed,Not Applicable
+TXN100355,2026-07-10 13:42:45,CUST1144,Croma,Wallet,Axis,Mumbai,1928.05,Success,Settled
+TXN100130,2026-07-10 15:54:36,CUST1263,Reliance Digital,UPI,ICICI,Chennai,19840.52,Success,Settled
+TXN100359,2026-07-10 19:37:23,CUST1259,Myntra,Credit Card,PNB,Mumbai,1074.67,Success,Settled
+TXN101113,2026-07-10 23:54:34,CUST1149,BookMyShow,Wallet,ICICI,Chennai,838.37,Success,Settled
+TXN100061,2026-07-11 02:44:11,CUST1021,Myntra,Wallet,HDFC,Pune,382.88,Success,Unsettled
+TXN101194,2026-07-11 03:13:09,CUST1124,Amazon,Debit Card,Axis,Chennai,2646.69,Success,Settled
+TXN100410,2026-07-11 10:44:11,CUST1227,Swiggy,Wallet,SBI,Hyderabad,1130.88,Success,Settled
+TXN101121,2026-07-12 05:56:18,CUST1275,Flipkart,Debit Card,HDFC,Delhi,12949.41,Success,Settled
+TXN100374,2026-07-12 06:21:46,CUST1296,Swiggy,Wallet,SBI,Kolkata,710.96,Success,Settled
+TXN100799,2026-07-12 10:33:28,CUST1153,BookMyShow,Credit Card,HDFC,Hyderabad,1444.02,Success,Settled
+TXN100508,2026-07-12 18:53:00,CUST1213,Myntra,Wallet,ICICI,Delhi,863.55,Failed,Not Applicable
+TXN100144,2026-07-13 00:21:08,CUST1176,Uber,Net Banking,HDFC,Bengaluru,209.04,Failed,Not Applicable
+TXN100213,2026-07-13 01:31:13,CUST1160,Reliance Digital,Net Banking,HDFC,Jaipur,19189.58,Failed,Not Applicable
+TXN100164,2026-07-13 06:04:11,CUST1162,Croma,UPI,Kotak,Chennai,632.14,Success,Settled
+TXN100925,2026-07-13 07:55:24,CUST1275,Croma,Wallet,Kotak,Kolkata,11471.14,Success,Settled
+TXN100482,2026-07-13 09:17:38,CUST1043,Uber,UPI,ICICI,Bengaluru,849.74,Success,Settled
+TXN100836,2026-07-13 16:40:52,CUST1098,Zomato,UPI,Kotak,Chennai,267.98,Failed,Not Applicable
+TXN100542,2026-07-13 20:13:03,CUST1127,Amazon,Credit Card,Axis,Delhi,4939.64,Success,Settled
+TXN100670,2026-07-13 22:57:36,CUST1133,BookMyShow,Net Banking,PNB,Kolkata,1133.61,Success,Settled
+TXN100428,2026-07-14 01:55:59,CUST1170,BigBasket,UPI,SBI,Pune,201.41,Success,Settled
+TXN100965,2026-07-14 03:32:40,CUST1258,Uber,Wallet,HDFC,Bengaluru,663.37,Failed,Not Applicable
+TXN100339,2026-07-14 03:56:47,CUST1198,Myntra,Credit Card,PNB,Chennai,429.59,Success,Settled
+TXN101114,2026-07-14 04:40:59,CUST1257,Amazon,UPI,Axis,Delhi,25137.46,Failed,Not Applicable
+TXN101104,2026-07-14 05:52:55,CUST1270,Reliance Digital,UPI,SBI,Hyderabad,412.81,Success,Settled
+TXN100491,2026-07-14 07:03:54,CUST1097,Amazon,UPI,HDFC,Bengaluru,1263.5,Success,Settled
+TXN100423,2026-07-15 02:17:28,CUST1155,Myntra,Debit Card,HDFC,Jaipur,1396.39,Success,Settled
+TXN100614,2026-07-15 03:49:46,CUST1255,Zomato,UPI,PNB,Delhi,882.74,Success,Settled
+TXN100862,2026-07-15 05:06:56,CUST1020,Reliance Digital,UPI,ICICI,Mumbai,18340.44,Success,Settled
+TXN100341,2026-07-15 07:30:38,CUST1038,Swiggy,UPI,SBI,Chennai,484.67,Success,Unsettled
+TXN100178,2026-07-15 07:42:11,CUST1283,Amazon,Net Banking,Kotak,Bengaluru,20749.11,Success,Settled
+TXN100142,2026-07-15 09:45:12,CUST1147,BigBasket,UPI,PNB,Mumbai,724.91,Success,Settled
+TXN100237,2026-07-15 10:24:17,CUST1005,Reliance Digital,UPI,Kotak,Kolkata,9812.2,Success,Settled
+TXN100394,2026-07-15 12:53:50,CUST1260,Uber,UPI,Kotak,Chennai,521.71,Success,Settled
+TXN100963,2026-07-15 12:57:51,CUST1104,Ola,Debit Card,PNB,Bengaluru,951.37,Success,Settled
+TXN100342,2026-07-15 13:32:11,CUST1174,Ola,Debit Card,Kotak,Kolkata,1416.24,Pending,Unsettled
+TXN101063,2026-07-15 14:11:53,CUST1198,Uber,UPI,Axis,Mumbai,146.78,Success,Settled
+TXN100861,2026-07-15 20:40:21,CUST1085,Zomato,UPI,SBI,Delhi,786.33,Success,Settled
+TXN100600,2026-07-15 22:12:14,CUST1132,BigBasket,UPI,PNB,Mumbai,422.95,Success,Settled
+TXN100440,2026-07-15 23:15:25,CUST1186,Ola,Debit Card,PNB,Mumbai,986.61,Success,Settled
+TXN100292,2026-07-16 03:13:14,CUST1217,Amazon,Net Banking,SBI,Kolkata,495.26,Success,Settled
+TXN100596,2026-07-16 04:35:58,CUST1040,Ola,Net Banking,PNB,Jaipur,1341.48,Success,Settled
+TXN100016,2026-07-16 07:02:04,CUST1273,Zomato,Wallet,SBI,Bengaluru,1113.95,Success,Unsettled
+TXN100456,2026-07-16 13:00:43,CUST1267,BookMyShow,UPI,PNB,Delhi,114.37,Success,Unsettled
+TXN100168,2026-07-16 13:08:53,CUST1219,Myntra,UPI,PNB,Kolkata,1011.72,Success,Settled
+TXN100627,2026-07-16 16:11:40,CUST1146,Swiggy,Credit Card,PNB,Kolkata,70.4,Failed,Not Applicable
+TXN100844,2026-07-17 00:05:53,CUST1142,BigBasket,UPI,HDFC,Mumbai,1273.35,Success,Settled
+TXN100713,2026-07-17 07:08:24,CUST1209,Myntra,UPI,PNB,Mumbai,926.3,Failed,Not Applicable
+TXN100842,2026-07-17 11:00:18,CUST1173,Amazon,Credit Card,Axis,Kolkata,613.72,Success,Settled
+TXN100795,2026-07-17 12:50:14,CUST1258,Flipkart,UPI,HDFC,Bengaluru,31516.53,Success,Settled
+TXN100896,2026-07-17 15:25:25,CUST1052,IRCTC,UPI,HDFC,Jaipur,143.51,Success,Settled
+TXN100265,2026-07-17 16:06:44,CUST1176,Zomato,Credit Card,SBI,Kolkata,1257.1,Success,Settled
+TXN100177,2026-07-17 17:47:35,CUST1246,Zomato,Debit Card,Axis,Chennai,505.38,Pending,Unsettled
+TXN100295,2026-07-17 19:59:43,CUST1180,Zomato,Credit Card,ICICI,Bengaluru,261.62,Success,Settled
+TXN100459,2026-07-17 20:43:00,CUST1103,BigBasket,Debit Card,HDFC,Mumbai,1182.73,Success,Settled
+TXN100280,2026-07-17 21:22:12,CUST1108,Uber,Wallet,PNB,Hyderabad,1306.02,Success,Settled
+TXN100555,2026-07-18 00:43:26,CUST1083,Swiggy,Net Banking,ICICI,Bengaluru,216.8,Pending,Unsettled
+TXN100534,2026-07-18 01:09:15,CUST1294,Croma,UPI,Axis,Jaipur,26435.69,Success,Settled
+TXN101164,2026-07-18 05:25:35,CUST1035,Ola,Credit Card,Kotak,Pune,1294.31,Success,Settled
+TXN100188,2026-07-18 11:39:33,CUST1241,IRCTC,UPI,Kotak,Delhi,4860.08,Success,Settled
+TXN100715,2026-07-18 12:35:23,CUST1121,Flipkart,Credit Card,SBI,Bengaluru,15969.36,Success,Settled
+TXN101172,2026-07-18 12:36:29,CUST1186,Croma,Debit Card,SBI,Bengaluru,299.97,Success,Settled
+TXN100249,2026-07-18 18:30:58,CUST1053,Swiggy,UPI,HDFC,Bengaluru,1417.86,Success,Settled
+TXN101045,2026-07-18 20:36:37,CUST1254,Myntra,Credit Card,Kotak,Chennai,1079.64,Success,Settled
+TXN100229,2026-07-18 22:54:48,CUST1021,Ola,Wallet,HDFC,Pune,1103.4,Success,Settled
+TXN100388,2026-07-19 01:11:04,CUST1234,Myntra,UPI,Axis,Kolkata,1233.55,Success,Settled
+TXN101002,2026-07-19 02:23:39,CUST1204,BigBasket,Debit Card,SBI,Hyderabad,72.21,Success,Settled
+TXN100181,2026-07-19 03:24:28,CUST1088,Ola,Net Banking,Kotak,Hyderabad,983.02,Success,Settled
+TXN100942,2026-07-19 04:21:51,CUST1218,Amazon,Net Banking,Kotak,Bengaluru,1155.26,Success,Settled
+TXN101189,2026-07-19 05:21:45,CUST1081,Ola,UPI,ICICI,Pune,720.37,Success,Settled
+TXN101055,2026-07-19 11:17:25,CUST1253,IRCTC,Debit Card,HDFC,Chennai,1953.63,Success,Settled
+TXN100920,2026-07-19 15:36:53,CUST1264,Myntra,Net Banking,ICICI,Chennai,1462.79,Success,Settled
+TXN100266,2026-07-19 22:57:22,CUST1023,Uber,Wallet,PNB,Mumbai,1099.67,Success,Settled
+TXN100267,2026-07-19 22:58:10,CUST1023,Uber,Wallet,PNB,Mumbai,1099.67,Success,Settled
+TXN100585,2026-07-19 23:06:00,CUST1036,Uber,Debit Card,HDFC,Chennai,313.69,Failed,Not Applicable
+TXN100098,2026-07-20 02:46:41,CUST1024,Reliance Digital,UPI,HDFC,Jaipur,1222.13,Failed,Not Applicable
+TXN100683,2026-07-20 03:54:31,CUST1055,Flipkart,UPI,ICICI,Chennai,21615.04,Success,Settled
+TXN100798,2026-07-20 06:55:41,CUST1046,Ola,UPI,ICICI,Chennai,302.14,Success,Settled
+TXN100385,2026-07-20 16:02:52,CUST1136,BigBasket,Credit Card,HDFC,Mumbai,987.84,Success,Unsettled
+TXN100872,2026-07-20 18:29:08,CUST1167,Croma,Net Banking,PNB,Chennai,452.14,Success,Settled
+TXN100377,2026-07-20 22:39:18,CUST1267,IRCTC,Debit Card,Kotak,Hyderabad,427.5,Success,Settled
+TXN100307,2026-07-20 23:34:17,CUST1002,BookMyShow,UPI,HDFC,Pune,1030.73,Success,Settled
+TXN100032,2026-07-21 02:44:53,CUST1176,Amazon,UPI,PNB,Jaipur,248.35,Success,Settled
+TXN101065,2026-07-21 12:24:48,CUST1097,Amazon,UPI,ICICI,Chennai,39127.26,Success,Settled
+TXN100207,2026-07-21 20:03:26,CUST1279,Myntra,Debit Card,Axis,Bengaluru,469.77,Pending,Unsettled
+TXN100194,2026-07-22 06:47:39,CUST1136,IRCTC,Net Banking,Kotak,Pune,30386.35,Success,Settled
+TXN100634,2026-07-22 09:15:22,CUST1103,Myntra,Credit Card,SBI,Mumbai,388.01,Success,Settled
+TXN100983,2026-07-22 09:16:09,CUST1044,Flipkart,UPI,Kotak,Bengaluru,17505.78,Success,Settled
+TXN100040,2026-07-23 09:31:53,CUST1136,BigBasket,UPI,HDFC,Chennai,317.14,Pending,Unsettled
+TXN101146,2026-07-23 09:52:54,CUST1040,Croma,UPI,PNB,Kolkata,3877.75,Success,Settled
+TXN100568,2026-07-23 16:32:07,CUST1212,BigBasket,UPI,Axis,Pune,1075.58,Success,Settled
+TXN100657,2026-07-23 16:52:27,CUST1190,Swiggy,UPI,SBI,Delhi,1491.03,Success,Settled
+TXN100173,2026-07-23 20:48:21,CUST1147,BigBasket,Net Banking,Axis,Pune,1175.95,Success,Settled
+TXN100678,2026-07-24 00:42:05,CUST1041,Flipkart,Credit Card,PNB,Mumbai,3715.83,Success,Settled
+TXN100318,2026-07-24 06:50:15,CUST1021,Zomato,UPI,ICICI,Bengaluru,286.97,Success,Settled
+TXN100610,2026-07-24 07:08:01,CUST1290,Zomato,Wallet,SBI,Mumbai,1293.27,Success,Settled
+TXN101144,2026-07-24 13:01:49,CUST1267,Ola,Credit Card,ICICI,Jaipur,1209.42,Success,Settled
+TXN100051,2026-07-24 13:34:19,CUST1287,Uber,Debit Card,ICICI,Kolkata,252.01,Success,Settled
+TXN100159,2026-07-24 15:51:16,CUST1033,Swiggy,UPI,Axis,Delhi,403.35,Success,Settled
+TXN100923,2026-07-24 16:48:05,CUST1116,Uber,UPI,Kotak,Kolkata,983.63,Failed,Not Applicable
+TXN101082,2026-07-24 21:02:27,CUST1256,IRCTC,Net Banking,SBI,Kolkata,3179.98,Success,Unsettled
+TXN100774,2026-07-24 21:08:40,CUST1147,Flipkart,Debit Card,SBI,Mumbai,379.33,Success,Settled
+TXN100443,2026-07-25 19:59:16,CUST1294,BookMyShow,UPI,HDFC,Bengaluru,912.98,Success,Settled
+TXN100816,2026-07-25 21:40:17,CUST1141,Croma,UPI,PNB,Delhi,98.79,Failed,Not Applicable
+TXN101226,2026-07-25 23:58:10,CUST1206,BookMyShow,Credit Card,HDFC,Jaipur,790.04,Success,Settled
+TXN100179,2026-07-26 01:20:13,CUST1166,IRCTC,Net Banking,SBI,Hyderabad,34098.68,Success,Settled
+TXN101123,2026-07-26 04:31:17,CUST1040,BookMyShow,UPI,Kotak,Pune,632.86,Success,Settled
+TXN101006,2026-07-26 11:25:30,CUST1021,Myntra,Net Banking,PNB,Chennai,478.81,Success,Unsettled
+TXN100379,2026-07-26 11:27:47,CUST1193,Flipkart,Net Banking,ICICI,Delhi,3276.71,Success,Settled
+TXN100737,2026-07-26 14:47:22,CUST1060,Zomato,UPI,HDFC,Bengaluru,516.94,Success,Settled
+TXN100106,2026-07-26 15:54:33,CUST1140,Ola,Wallet,SBI,Jaipur,1322.1,Success,Settled
+TXN100030,2026-07-26 17:17:32,CUST1190,Myntra,UPI,SBI,Kolkata,1328.44,Failed,Not Applicable
+TXN100220,2026-07-27 07:08:39,CUST1194,Reliance Digital,Credit Card,HDFC,Bengaluru,3512.7,Success,Settled
+TXN100335,2026-07-27 11:54:39,CUST1288,Amazon,Net Banking,Kotak,Hyderabad,2634.85,Success,Settled
+TXN100863,2026-07-27 12:02:44,CUST1043,Myntra,Debit Card,PNB,Pune,1025.23,Success,Settled
+TXN100192,2026-07-27 14:38:08,CUST1072,Croma,UPI,Kotak,Hyderabad,20994.6,Failed,Not Applicable
+TXN100150,2026-07-27 17:06:03,CUST1020,Amazon,Net Banking,ICICI,Bengaluru,8539.93,Success,Settled
+TXN100827,2026-07-27 17:36:04,CUST1184,Swiggy,UPI,Kotak,Bengaluru,147.11,Success,Settled
+TXN101085,2026-07-27 17:48:57,CUST1288,Myntra,UPI,HDFC,Jaipur,1325.36,Success,Settled
+TXN100011,2026-07-27 20:40:21,CUST1079,Ola,Net Banking,SBI,Chennai,770.66,Success,Settled
+TXN100154,2026-07-27 20:59:02,CUST1053,BigBasket,Net Banking,Kotak,Mumbai,135.14,Success,Settled
+TXN101010,2026-07-28 06:31:53,CUST1147,Zomato,Credit Card,Axis,Bengaluru,1459.22,Success,Settled
+TXN100879,2026-07-28 11:35:13,CUST1240,Flipkart,UPI,SBI,Pune,144.17,Success,Settled
+TXN100939,2026-07-28 16:53:27,CUST1128,IRCTC,Net Banking,Kotak,Chennai,37145.46,Pending,Unsettled
+TXN100571,2026-07-28 19:48:11,CUST1068,Zomato,UPI,PNB,Delhi,1243.88,Failed,Not Applicable
+TXN100550,2026-07-29 01:55:09,CUST1093,Amazon,UPI,SBI,Pune,15782.18,Success,Settled
+TXN100551,2026-07-29 01:55:46,CUST1093,Amazon,UPI,SBI,Pune,15782.18,Success,Settled
+TXN100479,2026-07-29 03:02:31,CUST1037,Amazon,UPI,SBI,Hyderabad,19763.58,Success,Settled
+TXN100759,2026-07-29 04:28:03,CUST1238,Reliance Digital,UPI,Axis,Chennai,35036.63,Success,Settled
+TXN100760,2026-07-29 04:28:29,CUST1238,Reliance Digital,UPI,Axis,Chennai,35036.63,Success,Settled
+TXN101016,2026-07-29 06:08:36,CUST1221,Reliance Digital,Credit Card,SBI,Delhi,3186.47,Success,Settled
+TXN100139,2026-07-29 10:28:46,CUST1039,BigBasket,UPI,PNB,Kolkata,344.07,Success,Settled
+TXN100986,2026-07-29 11:09:16,CUST1245,Myntra,Wallet,HDFC,Mumbai,272.8,Success,Settled
+TXN100889,2026-07-29 14:46:54,CUST1083,BigBasket,UPI,HDFC,Mumbai,416.28,Success,Settled
+TXN100035,2026-07-29 18:10:01,CUST1108,IRCTC,Net Banking,SBI,Mumbai,145.58,Failed,Not Applicable
+TXN100970,2026-07-29 18:22:47,CUST1128,BigBasket,Wallet,SBI,Mumbai,1395.24,Success,Settled
+TXN100971,2026-07-29 18:23:36,CUST1128,BigBasket,Wallet,SBI,Mumbai,1395.24,Success,Settled
+TXN100554,2026-07-29 18:55:25,CUST1296,Swiggy,Wallet,Kotak,Jaipur,1000.72,Success,Settled
+TXN100324,2026-07-29 20:40:21,CUST1256,Swiggy,Credit Card,Kotak,Kolkata,944.31,Success,Settled
+TXN101103,2026-07-30 09:35:16,CUST1072,Myntra,UPI,PNB,Jaipur,1004.54,Success,Settled
+TXN101191,2026-07-30 14:20:13,CUST1053,Zomato,UPI,Kotak,Chennai,1112.15,Success,Settled
+TXN101036,2026-07-30 17:15:29,CUST1293,Swiggy,Credit Card,HDFC,Bengaluru,950.06,Success,Unsettled
+TXN100151,2026-07-30 22:52:11,CUST1187,Amazon,Net Banking,PNB,Pune,185.63,Success,Settled
+TXN100981,2026-07-31 00:05:03,CUST1279,Flipkart,UPI,HDFC,Chennai,91.91,Success,Settled
+TXN100413,2026-07-31 01:26:48,CUST1155,Swiggy,Credit Card,Kotak,Hyderabad,281.33,Success,Settled
+TXN100499,2026-07-31 02:18:53,CUST1174,Myntra,Wallet,PNB,Delhi,1169.95,Success,Settled
+TXN100302,2026-07-31 04:06:35,CUST1034,Ola,UPI,PNB,Chennai,530.52,Success,Settled
+TXN100659,2026-07-31 07:15:39,CUST1152,Swiggy,Credit Card,ICICI,Bengaluru,1457.02,Success,Settled
+TXN100768,2026-07-31 08:28:35,CUST1253,BookMyShow,UPI,SBI,Pune,768.75,Success,Unsettled
+TXN100079,2026-07-31 09:29:41,CUST1017,Swiggy,UPI,ICICI,Jaipur,648.27,Success,Settled
+TXN100532,2026-07-31 11:41:51,CUST1121,Swiggy,Debit Card,ICICI,Delhi,559.36,Success,Settled
+TXN100129,2026-07-31 13:34:49,CUST1044,Myntra,UPI,SBI,Bengaluru,508.76,Success,Unsettled
+TXN100952,2026-08-01 03:06:37,CUST1254,Reliance Digital,Wallet,PNB,Bengaluru,2813.04,Success,Settled
+TXN100918,2026-08-01 18:52:17,CUST1075,BookMyShow,UPI,SBI,Pune,258.09,Success,Settled
+TXN100541,2026-08-01 19:17:59,CUST1114,Flipkart,Net Banking,PNB,Pune,2516.07,Failed,Not Applicable
+TXN100304,2026-08-01 19:30:55,CUST1133,Uber,UPI,ICICI,Bengaluru,1432.34,Success,Settled
+TXN100317,2026-08-01 22:02:34,CUST1107,Uber,Credit Card,ICICI,Kolkata,731.12,Success,Settled
+TXN101156,2026-08-02 03:43:01,CUST1087,Zomato,UPI,ICICI,Mumbai,474.49,Success,Settled
+TXN101187,2026-08-02 05:21:46,CUST1242,Amazon,Credit Card,SBI,Hyderabad,33098.48,Success,Settled
+TXN100656,2026-08-02 07:18:29,CUST1090,BookMyShow,Wallet,PNB,Bengaluru,1390.75,Success,Settled
+TXN100350,2026-08-02 11:02:39,CUST1076,Flipkart,Wallet,Kotak,Jaipur,19818.12,Success,Unsettled
+TXN100063,2026-08-02 13:57:14,CUST1084,BookMyShow,UPI,HDFC,Delhi,934.44,Success,Settled
+TXN101203,2026-08-02 20:35:32,CUST1207,BookMyShow,Credit Card,PNB,Delhi,1099.88,Success,Settled
+TXN100525,2026-08-02 20:47:12,CUST1227,Myntra,Debit Card,SBI,Kolkata,947.36,Pending,Unsettled
+TXN100252,2026-08-02 21:56:07,CUST1248,Amazon,Wallet,HDFC,Hyderabad,251.69,Success,Settled
+TXN100894,2026-08-03 03:12:47,CUST1291,Amazon,Wallet,SBI,Bengaluru,330.99,Success,Settled
+TXN100581,2026-08-03 03:59:34,CUST1053,BigBasket,Credit Card,PNB,Mumbai,1165.84,Success,Settled
+TXN100637,2026-08-03 05:51:21,CUST1088,Myntra,Debit Card,Kotak,Pune,376.59,Success,Settled
+TXN100136,2026-08-03 08:59:13,CUST1224,BookMyShow,Wallet,HDFC,Pune,722.54,Success,Settled
+TXN100996,2026-08-03 16:56:32,CUST1233,Ola,Debit Card,PNB,Jaipur,290.9,Success,Settled
+TXN100402,2026-08-03 17:16:08,CUST1259,Croma,Credit Card,Axis,Pune,28013.26,Failed,Not Applicable
+TXN101033,2026-08-03 17:34:52,CUST1061,IRCTC,Net Banking,Kotak,Chennai,728.13,Success,Settled
+TXN100206,2026-08-03 23:51:39,CUST1149,IRCTC,UPI,HDFC,Jaipur,1538.31,Success,Settled
+TXN100633,2026-08-04 03:41:44,CUST1167,Amazon,Credit Card,SBI,Hyderabad,639.12,Success,Settled
+TXN100880,2026-08-04 06:14:56,CUST1104,BookMyShow,UPI,Axis,Mumbai,418.52,Success,Settled
+TXN100618,2026-08-04 07:06:03,CUST1200,Ola,UPI,PNB,Hyderabad,116.64,Success,Settled
+TXN101209,2026-08-04 09:24:07,CUST1182,BigBasket,Debit Card,ICICI,Hyderabad,433.47,Success,Settled
+TXN101074,2026-08-04 11:16:48,CUST1005,BigBasket,Debit Card,ICICI,Kolkata,1329.01,Success,Settled
+TXN100853,2026-08-04 11:50:39,CUST1102,Swiggy,UPI,Axis,Jaipur,1250.12,Success,Settled
+TXN100255,2026-08-04 11:50:58,CUST1125,IRCTC,UPI,Axis,Jaipur,2024.08,Pending,Unsettled
+TXN101155,2026-08-04 15:28:40,CUST1295,Amazon,Debit Card,ICICI,Mumbai,35883.45,Success,Settled
+TXN101228,2026-08-04 17:27:09,CUST1133,IRCTC,UPI,Kotak,Kolkata,448.78,Success,Unsettled
+TXN101198,2026-08-04 18:13:35,CUST1049,Croma,UPI,ICICI,Delhi,796.58,Success,Settled
+TXN100859,2026-08-04 20:53:40,CUST1094,BookMyShow,Net Banking,Kotak,Mumbai,1115.87,Success,Settled
+TXN100560,2026-08-04 22:25:42,CUST1061,BookMyShow,UPI,Axis,Mumbai,395.12,Success,Settled
+TXN100444,2026-08-04 23:02:08,CUST1010,Ola,Net Banking,PNB,Jaipur,1439.86,Success,Settled
+TXN100940,2026-08-05 13:19:44,CUST1142,Uber,Credit Card,Kotak,Pune,1480.19,Success,Settled
+TXN100740,2026-08-05 13:30:01,CUST1060,Swiggy,Credit Card,HDFC,Kolkata,737.16,Success,Settled
+TXN100481,2026-08-05 16:58:18,CUST1041,Swiggy,UPI,SBI,Chennai,240.06,Success,Settled
+TXN100832,2026-08-05 18:38:29,CUST1059,Swiggy,UPI,ICICI,Kolkata,582.46,Success,Settled
+TXN100275,2026-08-06 07:56:33,CUST1005,Myntra,Credit Card,SBI,Pune,1272.46,Success,Settled
+TXN100330,2026-08-06 13:13:56,CUST1029,Uber,UPI,Kotak,Pune,840.66,Success,Settled
+TXN100331,2026-08-06 13:15:02,CUST1029,Uber,UPI,Kotak,Pune,840.66,Success,Settled
+TXN100964,2026-08-07 05:25:05,CUST1188,IRCTC,Credit Card,PNB,Mumbai,35697.64,Pending,Unsettled
+TXN101043,2026-08-07 10:43:26,CUST1079,BookMyShow,UPI,ICICI,Mumbai,102.56,Success,Settled
+TXN100461,2026-08-07 18:33:11,CUST1209,Uber,Debit Card,HDFC,Mumbai,1398.79,Success,Settled
+TXN100372,2026-08-07 18:38:23,CUST1212,Ola,UPI,SBI,Bengaluru,232.53,Success,Settled
+TXN100917,2026-08-07 21:11:43,CUST1028,Croma,Wallet,PNB,Jaipur,9581.52,Failed,Not Applicable
+TXN100829,2026-08-07 22:39:47,CUST1240,Flipkart,Debit Card,PNB,Hyderabad,530.42,Success,Settled
+TXN100271,2026-08-08 06:25:57,CUST1161,Uber,Debit Card,Axis,Chennai,224.1,Success,Settled
+TXN100376,2026-08-08 17:20:15,CUST1128,Croma,UPI,PNB,Hyderabad,16277.46,Success,Settled
+TXN101088,2026-08-08 17:46:06,CUST1044,BigBasket,UPI,Kotak,Kolkata,255.39,Success,Settled
+TXN101095,2026-08-08 23:19:45,CUST1267,Zomato,UPI,SBI,Pune,156.68,Success,Settled
+TXN100704,2026-08-09 04:15:48,CUST1039,Uber,Wallet,Kotak,Pune,975.04,Pending,Unsettled
+TXN100624,2026-08-09 08:22:34,CUST1295,IRCTC,Debit Card,SBI,Hyderabad,4310.76,Success,Unsettled
+TXN100841,2026-08-09 10:03:03,CUST1194,Uber,Debit Card,SBI,Hyderabad,1302.96,Success,Settled
+TXN101126,2026-08-09 12:38:05,CUST1073,Amazon,UPI,SBI,Kolkata,15672.87,Success,Settled
+TXN100852,2026-08-09 15:39:44,CUST1156,IRCTC,UPI,SBI,Mumbai,2423.02,Success,Settled
+TXN100703,2026-08-09 23:36:08,CUST1086,Myntra,Debit Card,ICICI,Hyderabad,775.29,Success,Settled
+TXN100628,2026-08-10 00:46:34,CUST1093,Amazon,Net Banking,Axis,Mumbai,529.87,Success,Settled
+TXN100561,2026-08-10 06:13:54,CUST1287,BookMyShow,Wallet,PNB,Pune,1498.54,Success,Settled
+TXN100562,2026-08-10 06:14:24,CUST1287,BookMyShow,Wallet,PNB,Pune,1498.54,Success,Settled
+TXN101040,2026-08-10 09:13:18,CUST1040,IRCTC,UPI,PNB,Chennai,4140.85,Failed,Not Applicable
+TXN100496,2026-08-10 11:26:02,CUST1166,Uber,UPI,PNB,Delhi,620.34,Pending,Unsettled
+TXN100059,2026-08-11 02:24:30,CUST1216,Uber,UPI,HDFC,Kolkata,530.66,Success,Settled
+TXN100060,2026-08-11 02:25:44,CUST1216,Uber,UPI,HDFC,Kolkata,530.66,Success,Settled
+TXN100621,2026-08-11 02:29:30,CUST1037,Reliance Digital,UPI,PNB,Bengaluru,28732.72,Success,Settled
+TXN101028,2026-08-11 03:23:27,CUST1180,Flipkart,Wallet,Axis,Chennai,3116.67,Failed,Not Applicable
+TXN100115,2026-08-11 04:29:05,CUST1290,Reliance Digital,UPI,HDFC,Pune,4878.59,Success,Settled
+TXN100708,2026-08-11 08:25:55,CUST1223,Reliance Digital,Debit Card,PNB,Delhi,21355.34,Success,Settled
+TXN100716,2026-08-11 13:49:06,CUST1252,BigBasket,Debit Card,ICICI,Mumbai,692.84,Success,Settled
+TXN101023,2026-08-11 23:16:21,CUST1008,Myntra,UPI,ICICI,Delhi,362.06,Success,Settled
+TXN101193,2026-08-12 00:41:58,CUST1244,Zomato,Wallet,HDFC,Hyderabad,1398.55,Success,Settled
+TXN100445,2026-08-12 01:23:54,CUST1113,Uber,Wallet,Axis,Bengaluru,933.4,Success,Settled
+TXN101084,2026-08-12 04:48:33,CUST1003,BigBasket,Credit Card,ICICI,Delhi,1248.68,Success,Settled
+TXN100968,2026-08-12 07:03:27,CUST1263,BookMyShow,Credit Card,Kotak,Jaipur,1063.28,Failed,Not Applicable
+TXN101070,2026-08-12 15:18:57,CUST1034,Zomato,Debit Card,HDFC,Jaipur,136.52,Success,Settled
+TXN100766,2026-08-12 15:53:13,CUST1240,BookMyShow,UPI,ICICI,Chennai,1369.06,Success,Settled
+TXN100969,2026-08-12 18:50:30,CUST1024,BigBasket,Debit Card,SBI,Jaipur,1079.89,Success,Settled
+TXN100906,2026-08-12 19:01:36,CUST1252,Croma,UPI,PNB,Hyderabad,243.22,Success,Settled
+TXN100507,2026-08-12 20:38:33,CUST1252,BookMyShow,Wallet,HDFC,Kolkata,1093.7,Success,Settled
+TXN100214,2026-08-12 21:13:55,CUST1242,Flipkart,Wallet,Kotak,Pune,20924.25,Success,Settled
+TXN100813,2026-08-13 00:21:41,CUST1156,Croma,Wallet,PNB,Pune,1980.76,Success,Settled
+TXN100263,2026-08-13 02:36:00,CUST1114,Ola,Credit Card,ICICI,Chennai,1135.47,Success,Settled
+TXN100662,2026-08-13 03:15:55,CUST1045,BigBasket,Debit Card,Axis,Pune,341.83,Success,Settled
+TXN100006,2026-08-14 06:04:58,CUST1052,BigBasket,Credit Card,ICICI,Kolkata,1478.72,Failed,Not Applicable
+TXN100356,2026-08-14 06:21:30,CUST1046,Amazon,UPI,Axis,Pune,3923.64,Success,Settled
+TXN100133,2026-08-14 16:23:37,CUST1204,Ola,Wallet,PNB,Delhi,864.56,Success,Settled
+TXN100019,2026-08-14 16:24:44,CUST1118,BookMyShow,UPI,HDFC,Hyderabad,377.11,Success,Settled
+TXN100958,2026-08-14 22:31:51,CUST1187,Flipkart,UPI,ICICI,Chennai,22845.23,Success,Settled
+TXN101005,2026-08-14 23:11:41,CUST1257,Flipkart,Debit Card,PNB,Hyderabad,655.61,Pending,Unsettled
+TXN100328,2026-08-15 04:45:00,CUST1113,Amazon,Debit Card,Axis,Hyderabad,14328.45,Success,Unsettled
+TXN100902,2026-08-15 08:27:43,CUST1179,BookMyShow,Credit Card,Axis,Mumbai,757.73,Success,Settled
+TXN100093,2026-08-15 08:28:47,CUST1078,IRCTC,Credit Card,HDFC,Bengaluru,3927.76,Success,Settled
+TXN100395,2026-08-15 15:10:45,CUST1256,Zomato,Credit Card,ICICI,Mumbai,721.1,Success,Settled
+TXN100990,2026-08-15 16:04:44,CUST1009,Myntra,UPI,Kotak,Kolkata,64.13,Pending,Unsettled
+TXN100498,2026-08-15 19:40:49,CUST1005,Reliance Digital,UPI,Kotak,Kolkata,32803.66,Success,Settled
+TXN100784,2026-08-15 20:17:35,CUST1120,Croma,UPI,ICICI,Jaipur,36301.86,Success,Settled
+TXN100711,2026-08-15 20:26:41,CUST1224,IRCTC,Credit Card,PNB,Delhi,1429.84,Success,Settled
+TXN100472,2026-08-16 01:08:54,CUST1256,BigBasket,Credit Card,SBI,Chennai,738.74,Success,Settled
+TXN100020,2026-08-16 05:10:55,CUST1293,BigBasket,Debit Card,Axis,Pune,1023.33,Success,Settled
+TXN100360,2026-08-16 23:30:47,CUST1243,Myntra,Debit Card,Kotak,Hyderabad,763.85,Success,Unsettled
+TXN100258,2026-08-16 23:54:01,CUST1038,BigBasket,Credit Card,Kotak,Kolkata,1008.47,Success,Settled
+TXN100467,2026-08-17 00:03:54,CUST1183,BigBasket,UPI,HDFC,Mumbai,357.76,Success,Settled
+TXN100050,2026-08-17 09:02:59,CUST1266,Amazon,Credit Card,HDFC,Pune,542.04,Success,Settled
+TXN101079,2026-08-17 10:50:11,CUST1185,BookMyShow,UPI,PNB,Mumbai,1127.06,Pending,Unsettled
+TXN100253,2026-08-17 21:11:34,CUST1203,Croma,UPI,Kotak,Chennai,518.78,Success,Settled
+TXN100821,2026-08-17 23:49:08,CUST1028,Zomato,Wallet,ICICI,Pune,741.95,Failed,Not Applicable
+TXN100955,2026-08-18 02:35:09,CUST1059,BookMyShow,Wallet,ICICI,Pune,279.59,Success,Settled
+TXN100319,2026-08-18 04:47:00,CUST1090,Myntra,UPI,Axis,Kolkata,630.59,Success,Settled
+TXN101122,2026-08-18 12:43:22,CUST1023,Swiggy,UPI,ICICI,Pune,170.32,Success,Settled
+TXN101046,2026-08-18 13:31:06,CUST1160,Amazon,UPI,SBI,Kolkata,4353.35,Success,Settled
+TXN100950,2026-08-18 13:42:44,CUST1225,Flipkart,Net Banking,Axis,Bengaluru,403.02,Success,Settled
+TXN100033,2026-08-18 18:18:35,CUST1002,Swiggy,UPI,SBI,Jaipur,192.91,Success,Settled
+TXN100632,2026-08-18 19:31:26,CUST1233,Myntra,UPI,HDFC,Delhi,948.22,Failed,Not Applicable
+TXN100072,2026-08-18 19:37:33,CUST1095,Flipkart,UPI,SBI,Kolkata,9184.42,Failed,Not Applicable
+TXN100427,2026-08-19 01:51:43,CUST1282,Flipkart,Credit Card,PNB,Mumbai,135.97,Failed,Not Applicable
+TXN100680,2026-08-19 03:07:24,CUST1064,Swiggy,Debit Card,SBI,Pune,155.4,Success,Settled
+TXN100611,2026-08-19 04:37:48,CUST1233,BigBasket,UPI,Axis,Hyderabad,732.42,Failed,Not Applicable
+TXN101077,2026-08-19 05:34:02,CUST1171,Myntra,Debit Card,PNB,Kolkata,720.6,Success,Settled
+TXN100162,2026-08-19 06:05:45,CUST1298,Croma,Net Banking,ICICI,Bengaluru,17068.09,Success,Settled
+TXN100887,2026-08-19 13:35:25,CUST1218,Croma,Net Banking,SBI,Pune,3778.34,Success,Settled
+TXN100975,2026-08-19 23:18:55,CUST1203,Reliance Digital,UPI,Axis,Pune,525.73,Success,Settled
+TXN100464,2026-08-20 01:31:37,CUST1118,Zomato,Wallet,ICICI,Chennai,611.05,Success,Settled
+TXN101116,2026-08-20 15:47:38,CUST1032,Flipkart,UPI,Axis,Mumbai,9875.1,Success,Settled
+TXN100366,2026-08-20 17:01:58,CUST1030,Reliance Digital,Wallet,Kotak,Chennai,583.32,Success,Settled
+TXN100733,2026-08-20 20:04:26,CUST1241,Flipkart,UPI,ICICI,Chennai,17937.32,Success,Settled
+TXN100306,2026-08-21 01:26:03,CUST1291,Croma,UPI,ICICI,Bengaluru,22365.16,Success,Settled
+TXN101062,2026-08-21 05:27:11,CUST1125,BigBasket,Net Banking,PNB,Pune,1084.39,Success,Settled
+TXN100509,2026-08-21 14:47:26,CUST1111,Ola,Debit Card,HDFC,Mumbai,118.54,Success,Settled
+TXN100278,2026-08-22 00:27:10,CUST1022,Ola,Wallet,PNB,Kolkata,1245.53,Success,Settled
+TXN101183,2026-08-22 01:38:44,CUST1165,Croma,Credit Card,PNB,Kolkata,3162.12,Success,Settled
+TXN100933,2026-08-22 07:29:36,CUST1084,Reliance Digital,Credit Card,SBI,Hyderabad,18024.98,Success,Settled
+TXN100985,2026-08-22 15:23:10,CUST1040,Uber,Wallet,HDFC,Bengaluru,1012.89,Failed,Not Applicable
+TXN100712,2026-08-22 22:55:47,CUST1249,Amazon,Wallet,HDFC,Delhi,14722.02,Success,Settled
+TXN100057,2026-08-22 23:58:14,CUST1066,IRCTC,Debit Card,Kotak,Delhi,2433.2,Success,Settled
+TXN100706,2026-08-23 01:58:22,CUST1178,Zomato,Wallet,HDFC,Jaipur,875.66,Success,Settled
+TXN100090,2026-08-23 02:15:08,CUST1261,IRCTC,Net Banking,SBI,Mumbai,13530.58,Success,Settled
+TXN100957,2026-08-23 04:17:15,CUST1195,Flipkart,Credit Card,Kotak,Jaipur,746.82,Failed,Not Applicable
+TXN101133,2026-08-23 06:11:25,CUST1007,Myntra,UPI,ICICI,Hyderabad,447.0,Success,Settled
+TXN100796,2026-08-23 09:25:05,CUST1165,Flipkart,Credit Card,Kotak,Delhi,3763.59,Success,Settled
+TXN101038,2026-08-23 09:25:44,CUST1297,Zomato,Wallet,HDFC,Mumbai,1406.37,Success,Settled
+TXN101099,2026-08-23 10:26:16,CUST1062,IRCTC,Debit Card,Axis,Delhi,4159.39,Success,Settled
+TXN100962,2026-08-23 14:00:21,CUST1098,Flipkart,UPI,PNB,Kolkata,8722.79,Success,Settled
+TXN101136,2026-08-23 14:55:33,CUST1076,BigBasket,Wallet,Kotak,Delhi,1311.44,Success,Settled
+TXN100815,2026-08-23 20:31:59,CUST1290,BookMyShow,Net Banking,PNB,Bengaluru,780.47,Success,Settled
+TXN100039,2026-08-24 02:23:03,CUST1205,Zomato,Net Banking,Kotak,Hyderabad,1452.32,Success,Settled
+TXN100113,2026-08-24 07:41:00,CUST1121,Swiggy,Wallet,ICICI,Mumbai,1054.0,Success,Settled
+TXN100325,2026-08-24 07:51:02,CUST1279,IRCTC,Wallet,HDFC,Chennai,35962.84,Success,Unsettled
+TXN100567,2026-08-24 11:02:18,CUST1085,Swiggy,Debit Card,Kotak,Chennai,548.38,Success,Settled
+TXN100742,2026-08-25 04:04:43,CUST1300,Amazon,UPI,Kotak,Delhi,33790.01,Failed,Not Applicable
+TXN100478,2026-08-25 06:22:22,CUST1229,Myntra,UPI,Axis,Jaipur,528.13,Success,Settled
+TXN100239,2026-08-25 16:03:55,CUST1092,Swiggy,UPI,HDFC,Bengaluru,783.19,Success,Settled
+TXN100205,2026-08-25 18:39:32,CUST1294,Myntra,UPI,Kotak,Delhi,471.0,Success,Settled
+TXN101072,2026-08-25 22:08:33,CUST1245,Croma,Net Banking,ICICI,Pune,8298.49,Failed,Not Applicable
+TXN100854,2026-08-26 12:39:00,CUST1211,Reliance Digital,Credit Card,SBI,Mumbai,443.3,Success,Settled
+TXN100587,2026-08-26 14:30:13,CUST1156,IRCTC,Credit Card,PNB,Hyderabad,2678.07,Success,Settled
+TXN101125,2026-08-26 20:00:12,CUST1211,Reliance Digital,Net Banking,Kotak,Kolkata,16160.06,Success,Settled
+TXN100903,2026-08-27 01:30:02,CUST1293,BookMyShow,Wallet,PNB,Delhi,340.91,Success,Settled
+TXN100371,2026-08-27 02:22:39,CUST1299,Uber,Debit Card,Kotak,Mumbai,1285.75,Success,Settled
+TXN101141,2026-08-27 02:25:59,CUST1077,BookMyShow,Debit Card,HDFC,Mumbai,104.87,Success,Settled
+TXN100752,2026-08-27 09:02:39,CUST1056,BookMyShow,Debit Card,Axis,Chennai,128.73,Success,Settled
+TXN101009,2026-08-27 09:38:02,CUST1133,Amazon,Credit Card,ICICI,Kolkata,101.12,Success,Settled
+TXN100418,2026-08-27 13:28:56,CUST1276,Reliance Digital,Debit Card,HDFC,Mumbai,194.38,Pending,Unsettled
+TXN100646,2026-08-27 14:12:34,CUST1042,IRCTC,Debit Card,ICICI,Delhi,26437.54,Success,Settled
+TXN100026,2026-08-27 14:45:31,CUST1245,Flipkart,Debit Card,Kotak,Bengaluru,23976.83,Success,Settled
+TXN101186,2026-08-27 14:57:36,CUST1139,Zomato,Debit Card,ICICI,Hyderabad,687.09,Success,Settled
+TXN100344,2026-08-27 17:59:14,CUST1219,Flipkart,UPI,ICICI,Kolkata,2450.19,Success,Settled
+TXN100707,2026-08-28 05:40:38,CUST1281,IRCTC,UPI,HDFC,Bengaluru,2116.08,Success,Settled
+TXN100669,2026-08-28 06:53:26,CUST1126,Reliance Digital,UPI,HDFC,Jaipur,2784.67,Success,Settled
+TXN100518,2026-08-28 07:56:02,CUST1029,Swiggy,Wallet,ICICI,Hyderabad,1112.34,Success,Settled
+TXN100045,2026-08-28 10:31:41,CUST1165,IRCTC,Credit Card,Axis,Kolkata,801.7,Success,Settled
+TXN100617,2026-08-28 19:16:52,CUST1042,IRCTC,Wallet,Axis,Jaipur,4987.47,Success,Unsettled
+TXN101059,2026-08-29 02:05:40,CUST1195,Zomato,UPI,PNB,Bengaluru,439.77,Success,Settled
+TXN100644,2026-08-29 04:38:29,CUST1238,Amazon,Wallet,SBI,Chennai,577.48,Pending,Unsettled
+TXN100790,2026-08-29 05:03:05,CUST1073,Myntra,Wallet,Kotak,Chennai,496.69,Success,Settled
+TXN100835,2026-08-29 05:44:25,CUST1270,Uber,Wallet,Kotak,Chennai,405.82,Success,Settled
+TXN101024,2026-08-29 14:33:45,CUST1234,Ola,Credit Card,Axis,Hyderabad,1239.43,Success,Settled
+TXN101066,2026-08-29 15:24:27,CUST1057,BookMyShow,UPI,HDFC,Kolkata,993.67,Success,Settled
+TXN100828,2026-08-29 22:31:37,CUST1075,BookMyShow,UPI,SBI,Delhi,553.78,Success,Settled
+TXN101001,2026-08-30 00:36:14,CUST1023,Flipkart,Debit Card,Axis,Delhi,3481.23,Success,Settled
+TXN101008,2026-08-30 02:34:18,CUST1256,Ola,UPI,Axis,Hyderabad,1309.25,Success,Settled
+TXN100273,2026-08-30 19:33:04,CUST1073,Zomato,Debit Card,Axis,Chennai,403.54,Success,Settled
+TXN101041,2026-08-30 21:24:42,CUST1291,Reliance Digital,Net Banking,Kotak,Delhi,731.23,Failed,Not Applicable
+TXN101050,2026-08-31 01:27:24,CUST1110,Zomato,Credit Card,Kotak,Hyderabad,73.87,Success,Settled
+TXN100515,2026-08-31 03:33:43,CUST1142,Swiggy,Debit Card,Kotak,Bengaluru,1170.99,Failed,Not Applicable
+TXN100480,2026-08-31 12:45:34,CUST1186,Reliance Digital,Net Banking,Kotak,Kolkata,1923.38,Failed,Not Applicable
+TXN100837,2026-08-31 17:45:42,CUST1097,BookMyShow,Wallet,Kotak,Jaipur,678.54,Success,Settled
+TXN100337,2026-08-31 18:59:53,CUST1073,BookMyShow,UPI,PNB,Mumbai,378.09,Success,Unsettled
+TXN100327,2026-08-31 22:04:37,CUST1144,BookMyShow,UPI,Axis,Hyderabad,375.39,Failed,Not Applicable
+TXN100574,2026-08-31 23:20:44,CUST1059,Uber,UPI,Kotak,Mumbai,1026.42,Success,Settled
+TXN100338,2026-09-01 01:03:53,CUST1229,Amazon,UPI,ICICI,Pune,33758.16,Success,Settled
+TXN100054,2026-09-01 01:57:16,CUST1079,Ola,Net Banking,SBI,Mumbai,176.03,Success,Settled
+TXN100869,2026-09-01 15:47:44,CUST1203,Ola,Credit Card,HDFC,Pune,962.57,Success,Unsettled
+TXN100524,2026-09-01 19:12:26,CUST1177,Reliance Digital,Debit Card,PNB,Delhi,1176.3,Success,Settled
+TXN100513,2026-09-01 19:23:25,CUST1282,BookMyShow,Net Banking,ICICI,Hyderabad,406.64,Success,Settled
+TXN100547,2026-09-01 19:26:13,CUST1104,Uber,Credit Card,HDFC,Jaipur,95.87,Success,Settled
+TXN100503,2026-09-01 20:27:43,CUST1231,Croma,UPI,ICICI,Hyderabad,25953.8,Success,Settled
+TXN100484,2026-09-02 03:32:52,CUST1140,Uber,Debit Card,Axis,Bengaluru,732.76,Failed,Not Applicable
+TXN100838,2026-09-02 15:06:08,CUST1251,Flipkart,UPI,PNB,Mumbai,35549.8,Pending,Unsettled
+TXN100148,2026-09-02 18:48:42,CUST1048,Amazon,Net Banking,PNB,Chennai,30857.11,Failed,Not Applicable
+TXN100535,2026-09-02 22:34:41,CUST1278,Uber,Net Banking,SBI,Bengaluru,840.82,Success,Settled
+TXN100254,2026-09-02 23:46:32,CUST1070,Uber,UPI,ICICI,Pune,542.02,Success,Settled
+TXN100055,2026-09-03 06:01:08,CUST1200,Ola,Wallet,Kotak,Delhi,730.93,Success,Settled
+TXN100037,2026-09-03 12:05:47,CUST1196,IRCTC,Wallet,HDFC,Kolkata,4429.07,Success,Settled
+TXN101218,2026-09-03 16:34:41,CUST1178,Swiggy,Credit Card,Axis,Bengaluru,1457.27,Success,Settled
+TXN100935,2026-09-03 18:18:12,CUST1051,BigBasket,Credit Card,SBI,Chennai,270.71,Success,Settled
+TXN101161,2026-09-04 02:47:04,CUST1038,BigBasket,Net Banking,PNB,Hyderabad,712.99,Success,Settled
+TXN100898,2026-09-04 10:40:24,CUST1162,BookMyShow,Wallet,SBI,Hyderabad,678.41,Success,Settled
+TXN101230,2026-09-04 12:41:08,CUST1229,Reliance Digital,UPI,ICICI,Delhi,272.11,Success,Settled
+TXN100287,2026-09-04 14:03:11,CUST1176,Ola,Net Banking,HDFC,Delhi,892.22,Success,Settled
+TXN100146,2026-09-04 16:54:18,CUST1198,Reliance Digital,UPI,ICICI,Bengaluru,498.41,Success,Settled
+TXN100191,2026-09-04 20:15:07,CUST1261,Ola,Credit Card,Kotak,Delhi,1412.09,Success,Settled
+TXN101223,2026-09-04 23:49:12,CUST1040,Ola,Net Banking,SBI,Bengaluru,1245.46,Success,Settled
+TXN100462,2026-09-05 00:21:21,CUST1276,Zomato,Wallet,Kotak,Jaipur,1216.24,Failed,Not Applicable
+TXN100909,2026-09-05 01:37:23,CUST1195,Croma,Debit Card,PNB,Delhi,37970.27,Success,Settled
+TXN100069,2026-09-05 02:05:38,CUST1006,BigBasket,Debit Card,SBI,Mumbai,1327.66,Success,Settled
+TXN101130,2026-09-05 04:54:57,CUST1030,Croma,Wallet,HDFC,Chennai,19964.22,Failed,Not Applicable
+TXN100564,2026-09-05 06:51:37,CUST1246,IRCTC,Credit Card,HDFC,Bengaluru,593.3,Success,Settled
+TXN101148,2026-09-05 07:50:23,CUST1076,Myntra,Debit Card,Axis,Pune,229.87,Success,Settled
+TXN100750,2026-09-05 08:38:47,CUST1254,Uber,Debit Card,PNB,Mumbai,1034.07,Success,Settled
+TXN101015,2026-09-05 11:48:33,CUST1143,BookMyShow,Credit Card,HDFC,Bengaluru,760.26,Success,Settled
+TXN100808,2026-09-05 12:47:45,CUST1108,Reliance Digital,Credit Card,Kotak,Hyderabad,246.02,Success,Settled
+TXN100809,2026-09-05 12:48:07,CUST1108,Reliance Digital,Credit Card,Kotak,Hyderabad,246.02,Success,Settled
+TXN100373,2026-09-05 12:57:26,CUST1042,IRCTC,Credit Card,ICICI,Bengaluru,790.39,Success,Settled
+TXN101042,2026-09-05 13:36:44,CUST1082,Myntra,Debit Card,PNB,Jaipur,756.83,Success,Settled
+TXN100403,2026-09-05 13:50:16,CUST1263,BigBasket,UPI,PNB,Hyderabad,712.1,Success,Settled
+TXN100658,2026-09-05 18:26:35,CUST1256,Amazon,Wallet,SBI,Kolkata,3067.44,Success,Settled
+TXN101232,2026-09-06 01:37:00,CUST1269,Uber,Debit Card,Axis,Delhi,1052.15,Success,Settled
+TXN100101,2026-09-06 02:27:09,CUST1129,BookMyShow,Credit Card,ICICI,Pune,490.78,Pending,Unsettled
+TXN100416,2026-09-06 04:30:39,CUST1125,Uber,UPI,PNB,Hyderabad,406.1,Success,Settled
+TXN100221,2026-09-06 12:43:30,CUST1115,Zomato,Wallet,HDFC,Delhi,317.0,Success,Settled
+TXN100272,2026-09-06 13:26:46,CUST1153,Myntra,Debit Card,Kotak,Mumbai,1277.55,Success,Settled
+TXN101081,2026-09-06 17:44:08,CUST1159,Myntra,UPI,HDFC,Hyderabad,623.08,Success,Unsettled
+TXN100948,2026-09-06 21:49:16,CUST1079,Croma,Credit Card,HDFC,Kolkata,2289.04,Success,Settled
+TXN100949,2026-09-06 21:50:45,CUST1079,Croma,Credit Card,HDFC,Kolkata,2289.04,Success,Settled
+TXN101139,2026-09-06 21:51:29,CUST1122,Zomato,UPI,ICICI,Hyderabad,171.57,Success,Settled
+TXN100575,2026-09-07 00:36:03,CUST1146,Ola,Debit Card,SBI,Bengaluru,518.62,Success,Settled
+TXN100681,2026-09-07 06:15:56,CUST1297,Swiggy,UPI,ICICI,Bengaluru,190.72,Success,Unsettled
+TXN100724,2026-09-07 07:46:09,CUST1095,IRCTC,Net Banking,Axis,Bengaluru,4216.4,Success,Settled
+TXN100725,2026-09-07 07:46:39,CUST1095,IRCTC,Net Banking,Axis,Bengaluru,4216.4,Success,Settled
+TXN100930,2026-09-07 08:59:05,CUST1023,BookMyShow,UPI,HDFC,Pune,835.02,Success,Settled
+TXN100104,2026-09-07 09:56:04,CUST1071,Flipkart,Net Banking,HDFC,Delhi,28721.76,Success,Settled
+TXN100812,2026-09-07 13:04:28,CUST1064,IRCTC,Credit Card,ICICI,Pune,11201.53,Pending,Unsettled
+TXN100247,2026-09-08 02:12:01,CUST1195,Ola,UPI,Kotak,Jaipur,1415.25,Success,Settled
+TXN100870,2026-09-08 05:45:58,CUST1200,Myntra,UPI,Axis,Pune,310.02,Success,Settled
+TXN101231,2026-09-08 08:52:47,CUST1075,Croma,Net Banking,Axis,Chennai,77.46,Success,Settled
+TXN100699,2026-09-08 09:26:47,CUST1034,IRCTC,Wallet,ICICI,Mumbai,13666.49,Success,Settled
+TXN101102,2026-09-08 11:13:29,CUST1269,Ola,Credit Card,Kotak,Mumbai,1292.41,Success,Settled
+TXN100502,2026-09-08 13:10:53,CUST1251,Croma,UPI,Kotak,Bengaluru,4574.38,Success,Settled
+TXN100326,2026-09-08 17:35:01,CUST1258,Uber,UPI,Axis,Jaipur,844.11,Success,Settled
+TXN100431,2026-09-08 19:19:34,CUST1283,Amazon,UPI,SBI,Mumbai,2192.56,Success,Settled
+TXN100881,2026-09-08 19:46:23,CUST1247,IRCTC,UPI,Axis,Chennai,19794.4,Success,Settled
+TXN100398,2026-09-09 13:04:31,CUST1150,Croma,Debit Card,Kotak,Hyderabad,389.4,Success,Settled
+TXN100308,2026-09-09 16:15:12,CUST1215,IRCTC,UPI,ICICI,Pune,740.17,Success,Settled
+TXN100709,2026-09-09 17:38:34,CUST1154,Uber,Wallet,Axis,Chennai,272.75,Success,Settled
+TXN100430,2026-09-09 18:39:45,CUST1114,Myntra,Net Banking,PNB,Chennai,1440.47,Success,Settled
+TXN100007,2026-09-09 20:14:28,CUST1088,Amazon,Debit Card,PNB,Pune,14344.22,Success,Settled
+TXN100994,2026-09-09 22:09:41,CUST1072,Amazon,Net Banking,Kotak,Jaipur,1123.67,Success,Settled
+TXN100698,2026-09-10 03:35:41,CUST1175,Myntra,Credit Card,HDFC,Chennai,1225.76,Success,Settled
+TXN100945,2026-09-10 06:34:52,CUST1174,Amazon,Net Banking,SBI,Mumbai,4800.43,Success,Unsettled
+TXN100114,2026-09-10 07:54:17,CUST1142,Ola,UPI,HDFC,Kolkata,1358.44,Success,Settled
+TXN100167,2026-09-10 07:57:38,CUST1221,Ola,Debit Card,SBI,Jaipur,444.08,Success,Settled
+TXN100843,2026-09-10 08:43:47,CUST1120,Uber,UPI,PNB,Mumbai,516.51,Success,Settled
+TXN100126,2026-09-10 08:57:31,CUST1288,Zomato,Wallet,Kotak,Delhi,1158.15,Success,Settled
+TXN100728,2026-09-10 09:08:17,CUST1286,Amazon,Net Banking,Kotak,Pune,34213.77,Success,Unsettled
+TXN100789,2026-09-10 17:12:43,CUST1293,Zomato,UPI,HDFC,Bengaluru,926.3,Success,Settled
+TXN101153,2026-09-10 19:44:14,CUST1050,Reliance Digital,UPI,ICICI,Kolkata,20350.55,Success,Settled
+TXN100290,2026-09-11 04:55:03,CUST1220,Reliance Digital,Net Banking,HDFC,Mumbai,1495.21,Success,Settled
+TXN100291,2026-09-11 04:56:09,CUST1220,Reliance Digital,Net Banking,HDFC,Mumbai,1495.21,Success,Settled
+TXN100473,2026-09-11 07:05:19,CUST1068,Myntra,Debit Card,PNB,Pune,1290.23,Success,Settled
+TXN101233,2026-09-11 09:21:07,CUST1052,Swiggy,Credit Card,Kotak,Mumbai,271.32,Pending,Unsettled
+TXN100664,2026-09-11 09:31:08,CUST1288,Swiggy,UPI,SBI,Kolkata,469.9,Success,Unsettled
+TXN101108,2026-09-11 16:28:02,CUST1056,BookMyShow,Net Banking,Axis,Chennai,969.06,Success,Settled
+TXN100451,2026-09-11 19:45:57,CUST1130,Reliance Digital,UPI,Kotak,Chennai,204.06,Success,Settled
+TXN100883,2026-09-11 20:18:40,CUST1241,Ola,UPI,SBI,Pune,932.68,Success,Settled
+TXN100884,2026-09-11 20:19:49,CUST1241,Ola,UPI,SBI,Pune,932.68,Success,Settled
+TXN100284,2026-09-11 20:25:47,CUST1207,Uber,Debit Card,PNB,Jaipur,168.74,Success,Settled
+TXN101089,2026-09-12 00:07:41,CUST1184,IRCTC,Credit Card,ICICI,Chennai,29294.67,Failed,Not Applicable
+TXN100439,2026-09-12 01:49:09,CUST1004,Flipkart,Debit Card,SBI,Kolkata,2282.17,Success,Settled
+TXN100463,2026-09-12 05:19:17,CUST1235,BookMyShow,Net Banking,Axis,Delhi,756.43,Success,Settled
+TXN100823,2026-09-12 06:47:19,CUST1032,Myntra,Wallet,Axis,Delhi,1341.72,Success,Settled
+TXN101080,2026-09-12 08:34:27,CUST1231,Reliance Digital,Debit Card,SBI,Jaipur,26941.21,Failed,Not Applicable
+TXN100697,2026-09-12 08:39:53,CUST1032,BookMyShow,UPI,Kotak,Delhi,1034.14,Success,Settled
+TXN101213,2026-09-12 09:11:20,CUST1082,Reliance Digital,Credit Card,Axis,Hyderabad,29545.09,Success,Settled
+TXN100899,2026-09-12 11:38:17,CUST1052,BookMyShow,UPI,Axis,Chennai,142.43,Success,Settled
+TXN100008,2026-09-12 16:23:25,CUST1167,BigBasket,Wallet,HDFC,Pune,1484.91,Success,Settled
+TXN100390,2026-09-12 17:46:00,CUST1067,Myntra,Credit Card,Axis,Mumbai,940.36,Failed,Not Applicable
+TXN100077,2026-09-12 20:41:24,CUST1220,Uber,UPI,Kotak,Delhi,1368.25,Success,Settled
+TXN100232,2026-09-12 22:00:44,CUST1263,Uber,Credit Card,Axis,Mumbai,828.46,Success,Settled
+TXN100732,2026-09-13 04:35:29,CUST1093,Amazon,Credit Card,SBI,Delhi,1667.75,Success,Settled
+TXN100293,2026-09-13 09:14:06,CUST1154,Zomato,UPI,Axis,Bengaluru,1112.3,Success,Settled
+TXN100012,2026-09-13 17:08:44,CUST1006,IRCTC,Net Banking,PNB,Mumbai,13799.49,Failed,Not Applicable
+TXN100346,2026-09-14 06:00:26,CUST1116,Amazon,Wallet,ICICI,Delhi,328.27,Success,Settled
+TXN100577,2026-09-15 02:27:52,CUST1160,Amazon,UPI,SBI,Mumbai,27031.47,Success,Settled
+TXN100580,2026-09-15 03:12:39,CUST1244,Amazon,UPI,ICICI,Kolkata,3593.76,Success,Settled
+TXN100256,2026-09-15 07:12:37,CUST1280,Myntra,UPI,PNB,Delhi,224.0,Success,Settled
+TXN100315,2026-09-15 13:48:36,CUST1067,Zomato,UPI,ICICI,Jaipur,912.33,Success,Settled
+TXN100201,2026-09-15 14:39:16,CUST1148,Myntra,Net Banking,HDFC,Hyderabad,1434.64,Success,Settled
+TXN100323,2026-09-15 16:49:38,CUST1110,Uber,UPI,ICICI,Jaipur,102.45,Success,Settled
+TXN101173,2026-09-15 19:17:09,CUST1128,Croma,UPI,HDFC,Delhi,4165.4,Success,Settled
+TXN100010,2026-09-15 19:46:41,CUST1220,Reliance Digital,Debit Card,Axis,Hyderabad,13631.96,Success,Settled
+TXN100029,2026-09-15 20:29:44,CUST1289,Amazon,UPI,HDFC,Pune,553.77,Success,Settled
+TXN100687,2026-09-15 23:13:01,CUST1203,Uber,Credit Card,PNB,Mumbai,812.63,Success,Settled
+TXN101068,2026-09-16 01:49:06,CUST1190,Ola,UPI,HDFC,Chennai,680.42,Success,Settled
+TXN100172,2026-09-16 06:58:23,CUST1096,Myntra,Credit Card,Kotak,Chennai,995.37,Success,Settled
+TXN100763,2026-09-16 14:38:43,CUST1250,Uber,UPI,PNB,Delhi,799.23,Success,Unsettled
+TXN100517,2026-09-16 15:11:41,CUST1248,BookMyShow,UPI,Axis,Mumbai,1381.75,Success,Settled
+TXN100998,2026-09-16 18:00:37,CUST1287,BookMyShow,Debit Card,HDFC,Kolkata,140.64,Success,Settled
+TXN100137,2026-09-16 18:13:53,CUST1174,Ola,UPI,ICICI,Bengaluru,173.25,Failed,Not Applicable
+TXN100086,2026-09-16 18:14:33,CUST1060,Ola,Wallet,Axis,Delhi,112.84,Success,Settled
+TXN100128,2026-09-16 19:47:25,CUST1272,Zomato,UPI,Axis,Chennai,264.3,Success,Settled
+TXN100661,2026-09-16 23:43:51,CUST1029,BookMyShow,Debit Card,PNB,Pune,1270.86,Success,Settled
+TXN100301,2026-09-17 02:44:55,CUST1043,Zomato,UPI,HDFC,Pune,982.37,Success,Settled
+TXN101054,2026-09-17 05:14:03,CUST1021,Swiggy,UPI,PNB,Delhi,1349.99,Failed,Not Applicable
+TXN100071,2026-09-17 12:38:45,CUST1282,Croma,UPI,ICICI,Kolkata,17915.72,Success,Settled
+TXN100070,2026-09-17 22:05:32,CUST1252,Uber,Credit Card,HDFC,Mumbai,859.45,Success,Settled
+TXN100818,2026-09-18 00:10:44,CUST1265,BigBasket,Wallet,HDFC,Pune,235.27,Success,Settled
+TXN100357,2026-09-18 01:33:05,CUST1160,Croma,Net Banking,Kotak,Chennai,413.35,Success,Settled
+TXN100227,2026-09-18 06:37:32,CUST1074,Amazon,Wallet,Axis,Delhi,274.92,Success,Settled
+TXN100085,2026-09-18 07:02:24,CUST1211,Myntra,Net Banking,Axis,Jaipur,522.32,Success,Settled
+TXN101205,2026-09-18 11:15:01,CUST1175,Amazon,Credit Card,Kotak,Mumbai,4336.92,Success,Settled
+TXN100667,2026-09-18 12:13:29,CUST1103,Reliance Digital,UPI,Axis,Jaipur,24453.48,Success,Settled
+TXN100096,2026-09-18 14:38:19,CUST1042,Reliance Digital,Wallet,ICICI,Chennai,1114.28,Success,Settled
+TXN101090,2026-09-18 15:56:37,CUST1216,Uber,UPI,SBI,Jaipur,99.85,Success,Unsettled
+TXN100124,2026-09-18 18:30:25,CUST1217,Myntra,Wallet,PNB,Delhi,1317.99,Failed,Not Applicable
+TXN100477,2026-09-18 22:56:41,CUST1296,Zomato,Debit Card,PNB,Bengaluru,565.57,Success,Settled
+TXN100603,2026-09-19 04:28:35,CUST1028,IRCTC,Net Banking,ICICI,Mumbai,228.46,Success,Settled
+TXN100723,2026-09-19 04:32:21,CUST1052,Myntra,Wallet,SBI,Jaipur,1093.04,Failed,Not Applicable
+TXN100538,2026-09-19 09:34:01,CUST1141,IRCTC,UPI,SBI,Mumbai,33759.45,Failed,Not Applicable
+TXN100441,2026-09-19 12:14:23,CUST1108,Myntra,Debit Card,SBI,Chennai,1097.17,Success,Settled
+TXN100442,2026-09-19 12:14:33,CUST1108,Myntra,Debit Card,SBI,Chennai,1097.17,Success,Settled
+TXN100877,2026-09-19 13:32:36,CUST1277,Reliance Digital,UPI,PNB,Pune,13015.35,Success,Settled
+TXN100665,2026-09-19 16:52:54,CUST1218,Uber,Net Banking,Axis,Bengaluru,475.63,Success,Unsettled
+TXN100593,2026-09-19 18:01:36,CUST1093,Uber,Credit Card,Kotak,Chennai,1346.76,Success,Unsettled
+TXN100754,2026-09-19 19:52:22,CUST1175,Croma,Wallet,SBI,Pune,20924.94,Success,Settled
+TXN100228,2026-09-19 21:04:02,CUST1170,Ola,Net Banking,HDFC,Kolkata,823.19,Success,Settled
+TXN100183,2026-09-19 21:26:06,CUST1149,BookMyShow,Net Banking,ICICI,Kolkata,980.15,Success,Settled
+TXN100855,2026-09-20 05:56:48,CUST1106,Uber,UPI,SBI,Jaipur,1130.13,Success,Settled
+TXN100348,2026-09-20 06:58:00,CUST1294,Ola,UPI,Axis,Jaipur,1049.38,Failed,Not Applicable
+TXN101225,2026-09-20 21:26:10,CUST1052,Amazon,Net Banking,Axis,Delhi,3665.83,Success,Settled
+TXN100764,2026-09-20 22:41:01,CUST1214,BookMyShow,Credit Card,HDFC,Kolkata,514.82,Success,Settled
+TXN100490,2026-09-20 23:46:41,CUST1273,Reliance Digital,Wallet,ICICI,Chennai,36848.4,Success,Settled
+TXN101069,2026-09-21 01:24:16,CUST1056,Flipkart,Net Banking,HDFC,Pune,25791.72,Success,Settled
+TXN100717,2026-09-21 06:57:50,CUST1075,Uber,UPI,Axis,Hyderabad,1043.14,Pending,Unsettled
+TXN100993,2026-09-21 11:17:10,CUST1245,Myntra,Wallet,Kotak,Bengaluru,137.88,Success,Settled
+TXN101167,2026-09-21 12:00:56,CUST1059,Zomato,UPI,PNB,Chennai,313.72,Failed,Not Applicable
+TXN101177,2026-09-21 13:21:18,CUST1052,Ola,UPI,PNB,Kolkata,1130.62,Success,Settled
+TXN100279,2026-09-21 13:21:52,CUST1017,Zomato,Credit Card,ICICI,Hyderabad,1119.82,Success,Settled
+TXN100269,2026-09-21 19:01:31,CUST1222,Uber,Credit Card,HDFC,Pune,393.87,Success,Settled
+TXN101120,2026-09-21 21:11:19,CUST1189,Ola,UPI,SBI,Hyderabad,258.39,Success,Settled
+TXN100226,2026-09-21 22:53:56,CUST1196,Ola,Wallet,Kotak,Hyderabad,773.69,Pending,Unsettled
+TXN100289,2026-09-22 01:41:21,CUST1141,Flipkart,UPI,PNB,Hyderabad,4619.51,Success,Unsettled
+TXN100412,2026-09-22 04:59:28,CUST1131,BigBasket,UPI,ICICI,Kolkata,861.5,Success,Settled
+TXN100849,2026-09-22 06:19:12,CUST1066,Croma,UPI,PNB,Delhi,363.27,Success,Settled
+TXN100956,2026-09-22 08:01:32,CUST1077,Flipkart,UPI,HDFC,Bengaluru,8607.27,Success,Settled
+TXN101178,2026-09-22 09:46:34,CUST1146,Zomato,Net Banking,Kotak,Pune,380.04,Success,Settled
+TXN100270,2026-09-22 09:51:40,CUST1053,IRCTC,Wallet,Kotak,Bengaluru,14742.07,Success,Settled
+TXN100099,2026-09-22 15:08:45,CUST1196,Amazon,Debit Card,PNB,Pune,233.15,Success,Settled
+TXN100189,2026-09-22 16:16:08,CUST1288,Amazon,UPI,ICICI,Jaipur,3855.53,Success,Settled
+TXN100343,2026-09-22 18:06:44,CUST1210,Reliance Digital,Net Banking,Kotak,Jaipur,173.75,Success,Unsettled
+TXN100934,2026-09-23 04:50:56,CUST1209,IRCTC,UPI,ICICI,Mumbai,69.43,Success,Settled
+TXN101211,2026-09-23 05:54:12,CUST1176,Myntra,Net Banking,Kotak,Jaipur,990.25,Success,Settled
+TXN100976,2026-09-23 06:08:13,CUST1236,Myntra,UPI,SBI,Pune,273.6,Success,Settled
+TXN100519,2026-09-23 08:00:18,CUST1006,IRCTC,Net Banking,PNB,Chennai,31963.65,Success,Settled
+TXN100605,2026-09-23 10:00:31,CUST1162,Swiggy,Debit Card,PNB,Delhi,475.86,Success,Settled
+TXN100731,2026-09-23 11:59:12,CUST1105,Uber,UPI,ICICI,Jaipur,1251.25,Success,Settled
+TXN101197,2026-09-23 13:10:24,CUST1218,Reliance Digital,UPI,Kotak,Pune,906.24,Success,Settled
+TXN100067,2026-09-23 13:31:01,CUST1138,Amazon,UPI,SBI,Mumbai,14452.88,Success,Settled
+TXN100739,2026-09-23 14:51:37,CUST1226,Amazon,UPI,SBI,Bengaluru,286.66,Success,Settled
+TXN100246,2026-09-23 20:58:44,CUST1016,Flipkart,Net Banking,ICICI,Kolkata,31915.2,Success,Settled
+TXN100751,2026-09-23 22:13:28,CUST1066,Zomato,Net Banking,ICICI,Pune,1366.38,Success,Settled
+TXN101185,2026-09-23 23:22:10,CUST1269,Zomato,Credit Card,SBI,Chennai,116.25,Success,Settled
+TXN100424,2026-09-23 23:43:07,CUST1280,IRCTC,UPI,PNB,Bengaluru,21589.57,Success,Settled
+TXN100864,2026-09-23 23:56:24,CUST1064,Amazon,Debit Card,PNB,Chennai,403.09,Success,Settled
+TXN100545,2026-09-24 08:28:10,CUST1028,IRCTC,Net Banking,Kotak,Bengaluru,713.3,Success,Settled
+TXN100075,2026-09-24 12:44:00,CUST1245,Myntra,UPI,HDFC,Chennai,325.48,Success,Unsettled
+TXN100391,2026-09-24 13:45:15,CUST1269,Swiggy,Wallet,PNB,Pune,151.2,Success,Settled
+TXN100105,2026-09-24 14:23:05,CUST1152,Swiggy,UPI,PNB,Chennai,894.59,Success,Settled
+TXN100034,2026-09-24 19:06:09,CUST1077,Ola,Debit Card,HDFC,Hyderabad,1076.16,Success,Settled
+TXN100553,2026-09-24 19:17:18,CUST1143,Zomato,Debit Card,PNB,Pune,925.75,Success,Settled
+TXN100677,2026-09-24 19:34:47,CUST1089,BookMyShow,Net Banking,ICICI,Delhi,813.29,Pending,Unsettled
+TXN100857,2026-09-25 13:15:35,CUST1169,Zomato,Debit Card,Axis,Kolkata,1247.4,Success,Settled
+TXN100803,2026-09-25 14:25:40,CUST1073,Zomato,UPI,Kotak,Bengaluru,1278.64,Success,Settled
+TXN101047,2026-09-25 15:14:44,CUST1291,IRCTC,UPI,ICICI,Mumbai,497.25,Success,Settled
+TXN100779,2026-09-25 15:23:30,CUST1208,Reliance Digital,Wallet,SBI,Jaipur,32591.96,Success,Settled
+TXN100514,2026-09-25 21:30:00,CUST1155,IRCTC,UPI,ICICI,Pune,50.15,Success,Unsettled
+TXN101147,2026-09-26 04:20:33,CUST1300,IRCTC,Net Banking,SBI,Jaipur,39536.07,Success,Settled
+TXN100594,2026-09-26 09:21:55,CUST1257,IRCTC,UPI,Axis,Hyderabad,26160.06,Success,Settled
+TXN100068,2026-09-26 12:53:22,CUST1094,Flipkart,Credit Card,SBI,Hyderabad,3193.37,Success,Settled
+TXN100422,2026-09-26 14:23:52,CUST1033,Reliance Digital,Wallet,PNB,Delhi,353.34,Success,Settled
+TXN101053,2026-09-26 22:07:53,CUST1295,Amazon,UPI,Axis,Jaipur,501.07,Success,Settled
+TXN101127,2026-09-27 02:41:19,CUST1197,Zomato,UPI,HDFC,Delhi,90.66,Success,Settled
+TXN100080,2026-09-27 03:56:21,CUST1102,Zomato,Credit Card,HDFC,Pune,1049.83,Failed,Not Applicable
+TXN101056,2026-09-27 06:30:16,CUST1063,Uber,Wallet,ICICI,Mumbai,1282.09,Pending,Unsettled
+TXN100978,2026-09-27 08:33:58,CUST1052,Reliance Digital,Credit Card,Axis,Delhi,23437.25,Success,Settled
+TXN100397,2026-09-27 14:04:58,CUST1233,Myntra,UPI,Kotak,Kolkata,583.21,Success,Settled
+TXN101215,2026-09-27 15:11:27,CUST1125,BookMyShow,UPI,PNB,Hyderabad,889.39,Success,Settled
+TXN100311,2026-09-27 16:35:29,CUST1125,Swiggy,Credit Card,ICICI,Kolkata,591.24,Success,Settled
+TXN100531,2026-09-27 22:22:14,CUST1272,Ola,UPI,ICICI,Kolkata,1393.94,Success,Settled
+TXN100134,2026-09-28 06:36:36,CUST1214,Zomato,UPI,HDFC,Chennai,1301.44,Success,Settled
+TXN100135,2026-09-28 06:37:22,CUST1214,Zomato,UPI,HDFC,Chennai,1301.44,Success,Settled
+TXN100516,2026-09-28 09:28:43,CUST1128,Myntra,UPI,ICICI,Jaipur,284.79,Success,Settled
+TXN100672,2026-09-28 12:37:14,CUST1025,Croma,UPI,ICICI,Mumbai,1485.9,Success,Unsettled
+TXN100257,2026-09-28 15:18:55,CUST1210,Croma,Net Banking,Axis,Bengaluru,207.24,Success,Settled
+TXN100729,2026-09-28 19:03:22,CUST1046,Flipkart,UPI,SBI,Mumbai,6742.4,Success,Settled
+TXN100730,2026-09-28 19:04:34,CUST1046,Flipkart,UPI,SBI,Mumbai,6742.4,Success,Settled
+TXN100023,2026-09-28 20:00:11,CUST1277,Flipkart,Wallet,HDFC,Mumbai,33280.78,Success,Settled
+TXN100222,2026-09-28 21:45:16,CUST1142,Reliance Digital,UPI,PNB,Mumbai,589.32,Success,Settled
+TXN101206,2026-09-28 21:45:41,CUST1096,Zomato,UPI,Kotak,Delhi,227.42,Success,Settled
+TXN100604,2026-09-29 02:27:58,CUST1200,IRCTC,Credit Card,ICICI,Bengaluru,38188.81,Success,Settled
+TXN100825,2026-09-29 03:22:16,CUST1169,IRCTC,Debit Card,SBI,Mumbai,16886.58,Success,Settled
+TXN101229,2026-09-29 05:57:12,CUST1236,BigBasket,UPI,HDFC,Hyderabad,117.38,Failed,Not Applicable
+TXN100186,2026-09-29 13:55:11,CUST1149,Zomato,Credit Card,Kotak,Chennai,445.16,Success,Settled
+TXN100364,2026-09-29 14:58:13,CUST1053,BigBasket,UPI,Kotak,Hyderabad,1035.16,Success,Settled
+TXN100208,2026-09-29 21:08:05,CUST1235,BigBasket,Net Banking,ICICI,Bengaluru,337.65,Success,Settled
+TXN100209,2026-09-29 21:08:53,CUST1235,BigBasket,Net Banking,ICICI,Bengaluru,337.65,Success,Settled
+TXN100082,2026-09-30 00:17:27,CUST1021,Croma,Credit Card,PNB,Hyderabad,14528.62,Success,Settled
+TXN100641,2026-09-30 09:24:00,CUST1051,Croma,Credit Card,Axis,Pune,941.21,Success,Settled
+TXN100599,2026-09-30 21:05:16,CUST1014,BookMyShow,UPI,Axis,Mumbai,303.47,Success,Unsettled
+TXN100049,2026-10-01 06:17:45,CUST1295,BookMyShow,UPI,PNB,Chennai,1283.62,Success,Settled
+TXN100757,2026-10-01 15:32:23,CUST1250,Uber,UPI,Kotak,Hyderabad,1056.2,Failed,Not Applicable
+TXN100198,2026-10-01 21:22:13,CUST1236,Ola,Debit Card,ICICI,Hyderabad,602.63,Failed,Not Applicable
+TXN101118,2026-10-01 23:14:12,CUST1245,Amazon,UPI,SBI,Delhi,6246.0,Success,Settled
+TXN100486,2026-10-02 12:39:34,CUST1212,Ola,UPI,SBI,Jaipur,387.06,Success,Settled
+TXN100487,2026-10-02 12:40:45,CUST1212,Ola,UPI,SBI,Jaipur,387.06,Success,Settled
+TXN100107,2026-10-02 13:34:25,CUST1039,BigBasket,UPI,SBI,Chennai,1135.05,Success,Settled
+TXN100583,2026-10-02 16:01:43,CUST1176,IRCTC,Debit Card,PNB,Pune,1674.6,Success,Settled
+TXN101216,2026-10-02 16:52:52,CUST1260,Reliance Digital,UPI,Axis,Chennai,350.86,Success,Settled
+TXN100946,2026-10-02 19:31:27,CUST1202,BigBasket,UPI,ICICI,Delhi,441.24,Success,Settled
+TXN100436,2026-10-02 21:17:21,CUST1136,Myntra,UPI,SBI,Delhi,118.2,Success,Settled
+TXN100092,2026-10-03 01:11:40,CUST1165,Myntra,Wallet,SBI,Pune,538.71,Success,Settled
+TXN100635,2026-10-03 01:30:12,CUST1233,Swiggy,UPI,Axis,Hyderabad,1342.3,Success,Settled
+TXN100788,2026-10-03 03:09:57,CUST1243,Croma,UPI,PNB,Bengaluru,22961.49,Success,Settled
+TXN101075,2026-10-03 19:40:37,CUST1117,Flipkart,Debit Card,Kotak,Bengaluru,5608.68,Pending,Unsettled
+TXN100015,2026-10-03 21:04:03,CUST1158,Swiggy,UPI,HDFC,Pune,221.09,Success,Unsettled
+TXN100217,2026-10-03 22:06:12,CUST1068,Zomato,Debit Card,Axis,Kolkata,1354.4,Success,Settled
+TXN101166,2026-10-04 04:35:59,CUST1148,Reliance Digital,Credit Card,Axis,Hyderabad,344.16,Success,Unsettled
+TXN100613,2026-10-04 11:35:22,CUST1055,Flipkart,Credit Card,PNB,Jaipur,507.73,Success,Settled
+TXN100989,2026-10-04 15:41:20,CUST1216,Ola,Debit Card,Kotak,Pune,832.15,Success,Settled
+TXN101182,2026-10-04 19:29:36,CUST1019,BigBasket,UPI,PNB,Chennai,653.08,Success,Settled
+TXN100685,2026-10-04 20:52:06,CUST1228,Zomato,UPI,Kotak,Chennai,614.08,Success,Settled
+TXN100814,2026-10-04 21:18:54,CUST1108,Myntra,UPI,SBI,Chennai,112.99,Success,Settled
+TXN101179,2026-10-05 12:21:01,CUST1013,Croma,Credit Card,SBI,Kolkata,345.23,Success,Settled
+TXN100693,2026-10-05 16:22:39,CUST1277,Uber,Debit Card,HDFC,Delhi,786.9,Success,Settled
+TXN101021,2026-10-05 23:35:07,CUST1209,Myntra,UPI,Kotak,Delhi,223.59,Pending,Unsettled
+TXN100912,2026-10-06 01:23:20,CUST1018,Reliance Digital,Debit Card,ICICI,Jaipur,10105.47,Success,Settled
+TXN100891,2026-10-06 05:10:59,CUST1211,Ola,Wallet,PNB,Mumbai,1008.22,Success,Settled
+TXN100997,2026-10-06 10:53:42,CUST1048,BigBasket,Debit Card,Axis,Bengaluru,1081.47,Success,Settled
+TXN100156,2026-10-06 11:31:21,CUST1192,Myntra,UPI,HDFC,Hyderabad,399.52,Pending,Unsettled
+TXN100190,2026-10-06 22:00:03,CUST1061,Uber,UPI,HDFC,Chennai,1160.74,Success,Unsettled
+TXN100143,2026-10-07 11:06:26,CUST1097,IRCTC,UPI,Kotak,Kolkata,397.03,Success,Settled
+TXN101169,2026-10-07 13:03:45,CUST1201,Flipkart,Wallet,Axis,Chennai,4087.88,Success,Settled
+TXN100783,2026-10-07 13:07:06,CUST1230,Myntra,UPI,Kotak,Delhi,238.29,Success,Unsettled
+TXN100027,2026-10-07 14:39:08,CUST1121,Zomato,Credit Card,HDFC,Pune,1285.93,Success,Settled
+TXN100176,2026-10-07 18:58:25,CUST1189,Flipkart,Credit Card,Kotak,Bengaluru,1644.12,Success,Settled
+TXN100806,2026-10-08 02:18:10,CUST1154,BigBasket,UPI,Axis,Mumbai,125.5,Success,Settled
+TXN100458,2026-10-08 03:19:31,CUST1185,Ola,UPI,PNB,Delhi,1065.77,Success,Settled
+TXN100046,2026-10-08 06:14:36,CUST1087,Uber,Net Banking,HDFC,Jaipur,1202.98,Failed,Not Applicable
+TXN100690,2026-10-08 07:21:51,CUST1251,BigBasket,Credit Card,SBI,Bengaluru,272.22,Success,Settled
+TXN100549,2026-10-08 08:32:18,CUST1088,BookMyShow,UPI,Kotak,Bengaluru,1427.65,Success,Settled
+TXN101011,2026-10-08 12:19:35,CUST1260,BookMyShow,Credit Card,ICICI,Delhi,1430.94,Success,Settled
+TXN100684,2026-10-08 20:35:00,CUST1185,Flipkart,Net Banking,ICICI,Delhi,3997.92,Success,Settled
+TXN100943,2026-10-09 00:07:38,CUST1004,Reliance Digital,Net Banking,Axis,Hyderabad,4529.94,Success,Settled
+TXN100310,2026-10-09 03:40:53,CUST1145,Swiggy,Wallet,ICICI,Hyderabad,1433.87,Success,Settled
+TXN100848,2026-10-09 03:55:13,CUST1237,BookMyShow,UPI,HDFC,Hyderabad,1191.8,Success,Settled
+TXN100776,2026-10-09 05:27:28,CUST1036,Reliance Digital,UPI,ICICI,Hyderabad,321.33,Success,Settled
+TXN101094,2026-10-09 05:57:53,CUST1160,Amazon,Net Banking,HDFC,Kolkata,9774.1,Success,Settled
+TXN100465,2026-10-09 07:05:02,CUST1048,Ola,Credit Card,PNB,Hyderabad,74.0,Success,Settled
+TXN100437,2026-10-09 13:31:12,CUST1024,Myntra,UPI,PNB,Hyderabad,618.85,Failed,Not Applicable
+TXN100180,2026-10-09 18:14:20,CUST1283,BigBasket,UPI,SBI,Jaipur,1278.14,Success,Settled
+TXN100787,2026-10-09 18:27:32,CUST1214,IRCTC,Wallet,SBI,Bengaluru,3254.08,Success,Unsettled
+TXN100438,2026-10-10 05:46:25,CUST1194,Reliance Digital,UPI,Kotak,Mumbai,14216.06,Success,Settled
+TXN101061,2026-10-10 07:35:42,CUST1144,Ola,UPI,PNB,Kolkata,406.35,Success,Settled
+TXN101210,2026-10-10 13:33:20,CUST1300,Uber,Credit Card,SBI,Pune,1254.48,Success,Settled
+TXN101083,2026-10-10 14:13:27,CUST1148,BigBasket,UPI,ICICI,Delhi,958.26,Success,Settled
+TXN100520,2026-10-10 19:48:12,CUST1114,Swiggy,UPI,HDFC,Chennai,519.82,Success,Settled
+TXN101018,2026-10-10 21:38:32,CUST1220,Flipkart,UPI,ICICI,Bengaluru,552.23,Failed,Not Applicable
+TXN100840,2026-10-11 00:53:38,CUST1299,Croma,Net Banking,HDFC,Pune,21581.54,Success,Settled
+TXN101174,2026-10-11 05:55:33,CUST1145,Zomato,UPI,HDFC,Pune,782.16,Success,Settled
+TXN101110,2026-10-11 15:07:32,CUST1003,Flipkart,UPI,Axis,Mumbai,114.51,Success,Settled
+TXN100984,2026-10-12 00:13:08,CUST1155,Myntra,Debit Card,ICICI,Hyderabad,923.44,Success,Settled
+TXN100606,2026-10-12 04:00:23,CUST1172,Reliance Digital,UPI,ICICI,Mumbai,26366.99,Failed,Not Applicable
+TXN100510,2026-10-12 05:43:12,CUST1286,IRCTC,Net Banking,Kotak,Chennai,13706.71,Failed,Not Applicable
+TXN100650,2026-10-12 06:51:16,CUST1034,Reliance Digital,UPI,Axis,Mumbai,4577.7,Success,Unsettled
+TXN100259,2026-10-12 18:19:57,CUST1215,Ola,Debit Card,HDFC,Hyderabad,1389.83,Failed,Not Applicable
+TXN100492,2026-10-12 21:08:39,CUST1225,Swiggy,Net Banking,HDFC,Pune,327.75,Success,Settled
+TXN100005,2026-10-13 03:00:14,CUST1186,Zomato,Debit Card,SBI,Mumbai,1461.29,Success,Settled
+TXN100013,2026-10-13 06:27:47,CUST1081,BigBasket,Credit Card,HDFC,Jaipur,1166.78,Success,Settled
+TXN100415,2026-10-13 06:46:08,CUST1272,IRCTC,Credit Card,Kotak,Delhi,1729.03,Success,Settled
+TXN100780,2026-10-13 08:37:17,CUST1267,Myntra,Debit Card,ICICI,Pune,621.59,Success,Settled
+TXN100804,2026-10-13 09:05:51,CUST1149,IRCTC,Net Banking,SBI,Delhi,3131.64,Pending,Unsettled
+TXN100811,2026-10-13 11:52:27,CUST1016,Zomato,Wallet,PNB,Kolkata,1193.72,Success,Settled
+TXN100505,2026-10-13 15:43:09,CUST1165,IRCTC,UPI,HDFC,Mumbai,192.4,Success,Settled
+TXN100630,2026-10-13 19:17:26,CUST1142,Ola,UPI,SBI,Mumbai,375.76,Success,Settled
+TXN101158,2026-10-13 19:47:20,CUST1014,Ola,UPI,SBI,Jaipur,1210.55,Success,Settled
+TXN100905,2026-10-13 23:41:42,CUST1015,Flipkart,UPI,ICICI,Chennai,38047.35,Success,Settled
+TXN101025,2026-10-14 08:04:46,CUST1284,IRCTC,Debit Card,SBI,Chennai,442.38,Success,Settled
+TXN100087,2026-10-14 08:40:09,CUST1256,Uber,Net Banking,Axis,Delhi,655.08,Success,Settled
+TXN100165,2026-10-14 10:42:23,CUST1183,Uber,Wallet,HDFC,Hyderabad,424.77,Success,Settled
+TXN100161,2026-10-14 15:36:20,CUST1241,Ola,UPI,PNB,Chennai,1192.43,Success,Settled
+TXN100163,2026-10-15 00:36:30,CUST1238,Myntra,Net Banking,Axis,Bengaluru,1231.45,Success,Settled
+TXN100411,2026-10-15 03:24:40,CUST1039,Croma,UPI,SBI,Mumbai,4059.82,Success,Unsettled
+TXN101097,2026-10-15 03:53:46,CUST1064,BigBasket,Credit Card,SBI,Delhi,1243.23,Success,Settled
+TXN100216,2026-10-15 08:13:49,CUST1267,Ola,Credit Card,HDFC,Pune,351.11,Success,Settled
+TXN100088,2026-10-15 15:32:56,CUST1123,Amazon,Net Banking,SBI,Jaipur,745.75,Success,Settled
+TXN100497,2026-10-15 17:13:41,CUST1185,Ola,UPI,PNB,Pune,235.88,Success,Settled
+TXN100460,2026-10-15 17:17:14,CUST1178,BigBasket,Wallet,ICICI,Pune,1105.64,Success,Settled
+TXN100017,2026-10-15 18:16:13,CUST1103,Amazon,Net Banking,ICICI,Chennai,248.79,Failed,Not Applicable
+TXN100320,2026-10-15 19:44:57,CUST1114,Flipkart,UPI,SBI,Chennai,121.04,Success,Settled
+TXN100992,2026-10-16 02:10:41,CUST1074,IRCTC,Credit Card,PNB,Delhi,231.87,Success,Settled
+TXN100781,2026-10-16 03:30:30,CUST1015,BigBasket,Wallet,Kotak,Jaipur,810.72,Success,Settled
+TXN100089,2026-10-16 05:40:41,CUST1079,IRCTC,Credit Card,PNB,Jaipur,4967.48,Failed,Not Applicable
+TXN100834,2026-10-16 16:10:49,CUST1195,Flipkart,Net Banking,HDFC,Hyderabad,183.91,Success,Settled
+TXN101151,2026-10-17 03:31:55,CUST1024,Flipkart,UPI,PNB,Hyderabad,1299.92,Success,Settled
+TXN100250,2026-10-17 03:44:18,CUST1284,Ola,UPI,Kotak,Hyderabad,797.91,Success,Settled
+TXN100537,2026-10-17 05:23:38,CUST1075,Ola,Net Banking,HDFC,Hyderabad,1425.99,Success,Settled
+TXN101112,2026-10-17 11:43:05,CUST1265,Amazon,UPI,HDFC,Mumbai,651.2,Success,Settled
+TXN100218,2026-10-17 12:11:01,CUST1131,Uber,Wallet,HDFC,Pune,1028.79,Success,Settled
+TXN100453,2026-10-17 13:33:57,CUST1296,Ola,UPI,PNB,Chennai,756.61,Pending,Unsettled
+TXN100036,2026-10-17 17:14:46,CUST1091,IRCTC,Credit Card,HDFC,Bengaluru,780.38,Failed,Not Applicable
+TXN100409,2026-10-17 23:42:37,CUST1196,IRCTC,Credit Card,Axis,Hyderabad,4094.09,Success,Settled
+TXN100276,2026-10-18 01:09:43,CUST1228,Ola,Credit Card,SBI,Mumbai,1000.42,Success,Settled
+TXN101051,2026-10-18 01:26:05,CUST1053,Zomato,Debit Card,ICICI,Mumbai,615.25,Success,Settled
+TXN100353,2026-10-18 06:17:46,CUST1177,Zomato,Credit Card,ICICI,Chennai,1191.47,Failed,Not Applicable
+TXN101180,2026-10-18 08:29:04,CUST1043,Zomato,UPI,Kotak,Bengaluru,985.66,Success,Settled
+TXN100182,2026-10-18 10:39:01,CUST1296,Swiggy,UPI,PNB,Pune,1248.34,Success,Settled
+TXN100140,2026-10-18 11:11:51,CUST1290,BookMyShow,Net Banking,PNB,Hyderabad,706.42,Failed,Not Applicable
+TXN101117,2026-10-18 11:45:37,CUST1037,BookMyShow,Credit Card,Kotak,Mumbai,1072.45,Success,Settled
+TXN101154,2026-10-18 13:02:33,CUST1219,Ola,UPI,ICICI,Chennai,1352.11,Success,Settled
+TXN100830,2026-10-18 22:12:10,CUST1233,Myntra,Wallet,HDFC,Kolkata,947.19,Success,Settled
+TXN100245,2026-10-19 00:59:39,CUST1041,IRCTC,Debit Card,PNB,Hyderabad,18434.62,Success,Unsettled
+TXN100171,2026-10-19 03:33:05,CUST1191,Swiggy,Credit Card,HDFC,Bengaluru,931.34,Success,Unsettled
+TXN100655,2026-10-19 03:35:03,CUST1025,Amazon,UPI,ICICI,Jaipur,723.71,Success,Unsettled
+TXN100696,2026-10-19 11:03:26,CUST1260,Reliance Digital,UPI,Axis,Jaipur,3125.89,Success,Settled
+TXN100235,2026-10-19 15:24:41,CUST1252,Flipkart,Credit Card,SBI,Hyderabad,3549.35,Success,Settled
+TXN101013,2026-10-19 17:00:56,CUST1274,IRCTC,Wallet,Axis,Mumbai,35595.56,Success,Settled
+TXN100153,2026-10-19 18:20:49,CUST1271,Uber,Credit Card,SBI,Pune,724.82,Success,Settled
+TXN100743,2026-10-19 20:03:50,CUST1146,Amazon,Net Banking,PNB,Mumbai,31888.87,Success,Settled
+TXN101159,2026-10-19 21:49:21,CUST1062,IRCTC,Credit Card,Axis,Kolkata,2987.75,Failed,Not Applicable
+TXN100522,2026-10-19 23:06:22,CUST1070,Croma,Credit Card,Kotak,Pune,7977.76,Success,Settled
+TXN100354,2026-10-20 01:49:17,CUST1206,BookMyShow,UPI,Axis,Hyderabad,741.19,Success,Settled
+TXN100368,2026-10-20 01:54:39,CUST1184,Flipkart,Debit Card,ICICI,Bengaluru,29021.13,Success,Settled
+TXN101032,2026-10-20 02:35:12,CUST1296,IRCTC,Credit Card,SBI,Chennai,11743.11,Success,Settled
+TXN100892,2026-10-20 04:33:50,CUST1204,Myntra,Net Banking,ICICI,Delhi,1232.49,Success,Settled
+TXN100274,2026-10-20 14:47:25,CUST1089,IRCTC,Debit Card,SBI,Kolkata,23808.27,Failed,Not Applicable
+TXN100160,2026-10-20 15:54:55,CUST1044,Flipkart,Debit Card,ICICI,Mumbai,2023.34,Success,Settled
+TXN100559,2026-10-20 16:21:33,CUST1267,BookMyShow,Net Banking,PNB,Kolkata,569.55,Success,Settled
+TXN101145,2026-10-20 16:49:48,CUST1186,BigBasket,UPI,Axis,Hyderabad,1371.94,Success,Settled
+TXN100064,2026-10-20 19:24:26,CUST1125,Reliance Digital,UPI,PNB,Jaipur,731.02,Success,Settled
+TXN100076,2026-10-21 01:06:48,CUST1286,Reliance Digital,Wallet,Axis,Pune,1437.25,Success,Settled
+TXN101217,2026-10-21 03:17:20,CUST1269,IRCTC,UPI,Kotak,Bengaluru,1488.91,Failed,Not Applicable
+TXN100433,2026-10-21 09:52:23,CUST1242,IRCTC,Net Banking,SBI,Hyderabad,1693.59,Success,Unsettled
+TXN101135,2026-10-21 12:59:36,CUST1033,Zomato,Credit Card,SBI,Jaipur,458.08,Success,Settled
+TXN100674,2026-10-21 15:12:47,CUST1191,Myntra,Wallet,Axis,Chennai,1245.57,Success,Settled
+TXN101091,2026-10-21 16:29:54,CUST1151,Ola,UPI,Axis,Bengaluru,597.28,Success,Settled
+TXN101105,2026-10-21 18:22:24,CUST1016,Myntra,Wallet,PNB,Bengaluru,901.67,Success,Settled
+TXN101143,2026-10-22 03:30:53,CUST1041,Swiggy,UPI,SBI,Chennai,1006.17,Success,Settled
+TXN100588,2026-10-22 03:42:16,CUST1151,Swiggy,UPI,ICICI,Delhi,940.55,Success,Settled
+TXN100589,2026-10-22 03:43:32,CUST1151,Swiggy,UPI,ICICI,Delhi,940.55,Success,Settled
+TXN100147,2026-10-22 03:45:46,CUST1044,Reliance Digital,UPI,Kotak,Chennai,38869.38,Success,Settled
+TXN100100,2026-10-22 05:42:33,CUST1148,Amazon,Net Banking,Kotak,Bengaluru,21084.97,Success,Settled
+TXN101060,2026-10-22 07:05:20,CUST1300,Uber,Wallet,Axis,Kolkata,232.66,Success,Settled
+TXN100195,2026-10-22 07:24:56,CUST1195,Uber,UPI,PNB,Pune,305.54,Success,Settled
+TXN100607,2026-10-22 10:27:40,CUST1173,IRCTC,Net Banking,PNB,Bengaluru,13462.89,Success,Settled
+TXN100874,2026-10-22 14:28:10,CUST1007,Uber,UPI,HDFC,Mumbai,610.61,Success,Settled
+TXN100833,2026-10-22 17:29:47,CUST1090,Myntra,UPI,ICICI,Bengaluru,123.22,Success,Settled
+TXN100801,2026-10-22 19:05:36,CUST1284,Flipkart,Credit Card,HDFC,Kolkata,419.73,Success,Settled
+TXN101163,2026-10-22 20:33:29,CUST1255,IRCTC,UPI,SBI,Pune,1724.88,Success,Settled
+TXN100230,2026-10-23 02:20:18,CUST1109,Croma,UPI,PNB,Mumbai,1711.47,Success,Settled
+TXN100702,2026-10-23 04:13:42,CUST1294,Swiggy,UPI,Axis,Mumbai,1479.5,Success,Settled
+TXN100886,2026-10-23 05:43:07,CUST1198,Zomato,Debit Card,SBI,Pune,648.65,Success,Settled
+TXN100336,2026-10-23 08:42:23,CUST1294,Amazon,Credit Card,Kotak,Delhi,333.79,Success,Unsettled
+TXN100003,2026-10-23 10:10:37,CUST1217,BigBasket,UPI,ICICI,Bengaluru,1225.58,Success,Settled
+TXN100073,2026-10-23 11:40:26,CUST1100,Ola,UPI,SBI,Hyderabad,919.38,Pending,Unsettled
+TXN100910,2026-10-23 13:52:40,CUST1187,Ola,Wallet,PNB,Bengaluru,333.4,Success,Settled
+TXN100094,2026-10-23 14:26:24,CUST1226,Myntra,UPI,Kotak,Kolkata,1312.37,Failed,Not Applicable
+TXN100095,2026-10-23 14:26:47,CUST1226,Myntra,UPI,Kotak,Kolkata,1312.37,Failed,Not Applicable
+TXN100744,2026-10-23 15:10:36,CUST1246,Zomato,Credit Card,PNB,Jaipur,1265.25,Success,Settled
+TXN100058,2026-10-23 22:25:12,CUST1237,BookMyShow,UPI,HDFC,Jaipur,1014.72,Success,Settled
+TXN100365,2026-10-24 07:10:50,CUST1173,BookMyShow,UPI,PNB,Hyderabad,467.05,Success,Settled
+TXN100826,2026-10-24 13:43:01,CUST1182,Croma,Credit Card,Axis,Kolkata,11776.51,Success,Settled
+TXN101039,2026-10-24 17:04:09,CUST1048,Zomato,UPI,Axis,Hyderabad,214.19,Success,Settled
+TXN100489,2026-10-24 22:14:20,CUST1200,Flipkart,Wallet,Axis,Pune,11599.98,Success,Settled
+TXN100121,2026-10-25 00:02:52,CUST1059,Ola,Wallet,PNB,Pune,484.65,Success,Settled
+TXN100666,2026-10-25 02:34:56,CUST1269,Zomato,UPI,HDFC,Chennai,266.84,Success,Unsettled
+TXN100125,2026-10-25 14:06:49,CUST1247,BigBasket,UPI,HDFC,Hyderabad,566.37,Success,Settled
+TXN100065,2026-10-25 14:07:15,CUST1273,Zomato,Credit Card,PNB,Hyderabad,1206.57,Success,Settled
+TXN100911,2026-10-25 19:44:29,CUST1236,BookMyShow,UPI,SBI,Jaipur,379.88,Success,Settled
+TXN100663,2026-10-26 02:59:04,CUST1204,BookMyShow,UPI,PNB,Chennai,796.64,Success,Settled
+TXN100846,2026-10-26 07:00:09,CUST1178,Amazon,Wallet,Axis,Chennai,3960.01,Success,Settled
+TXN100960,2026-10-26 18:35:47,CUST1172,Zomato,UPI,HDFC,Mumbai,680.51,Success,Settled
+TXN101128,2026-10-27 09:37:49,CUST1221,IRCTC,Debit Card,HDFC,Jaipur,421.52,Success,Settled
+TXN100281,2026-10-27 12:01:34,CUST1273,Reliance Digital,UPI,Kotak,Bengaluru,371.13,Success,Settled
+TXN101007,2026-10-27 12:36:38,CUST1255,BookMyShow,UPI,HDFC,Bengaluru,168.0,Success,Settled
+TXN100152,2026-10-27 13:34:51,CUST1123,BigBasket,UPI,Axis,Pune,1143.44,Success,Settled
+TXN100197,2026-10-27 17:41:39,CUST1071,Uber,Debit Card,SBI,Hyderabad,1316.86,Success,Settled
+TXN100973,2026-10-27 17:42:46,CUST1183,BigBasket,UPI,PNB,Jaipur,527.47,Success,Settled
+TXN100452,2026-10-27 19:34:14,CUST1283,BigBasket,Wallet,Kotak,Kolkata,1488.19,Success,Settled
+TXN100261,2026-10-27 23:17:09,CUST1170,Swiggy,Wallet,Axis,Mumbai,871.04,Success,Settled
+TXN100262,2026-10-27 23:17:47,CUST1170,Swiggy,Wallet,Axis,Mumbai,871.04,Success,Settled
+TXN101201,2026-10-28 00:24:59,CUST1062,Croma,UPI,Axis,Delhi,164.89,Success,Settled
+TXN100576,2026-10-28 02:00:43,CUST1026,Myntra,UPI,Axis,Delhi,838.43,Success,Settled
+TXN100203,2026-10-28 13:15:46,CUST1052,Croma,Credit Card,ICICI,Kolkata,28444.19,Success,Settled
+TXN101027,2026-10-28 15:58:53,CUST1298,IRCTC,Wallet,HDFC,Jaipur,26833.9,Success,Settled
+TXN100193,2026-10-28 17:06:01,CUST1154,Croma,Credit Card,HDFC,Hyderabad,22756.02,Success,Settled
+TXN100770,2026-10-28 22:03:06,CUST1286,Flipkart,UPI,SBI,Mumbai,1741.2,Success,Settled
+TXN100238,2026-10-28 23:19:15,CUST1211,Reliance Digital,UPI,HDFC,Jaipur,3389.38,Success,Settled
+TXN100429,2026-10-29 07:09:10,CUST1157,Zomato,Net Banking,Kotak,Bengaluru,1356.17,Success,Settled
+TXN100736,2026-10-29 07:48:54,CUST1087,IRCTC,Debit Card,Axis,Hyderabad,17981.54,Success,Settled
+TXN100240,2026-10-29 08:23:17,CUST1041,Ola,UPI,Axis,Kolkata,423.48,Success,Settled
+TXN101071,2026-10-29 10:26:17,CUST1254,Croma,UPI,SBI,Pune,8545.65,Success,Settled
+TXN100692,2026-10-29 18:34:30,CUST1253,BookMyShow,Wallet,Axis,Pune,198.72,Success,Settled
+TXN100528,2026-10-29 23:35:10,CUST1023,Croma,UPI,SBI,Delhi,3719.3,Success,Settled
+TXN100352,2026-10-29 23:39:37,CUST1076,BookMyShow,Debit Card,Kotak,Mumbai,812.49,Success,Settled
+TXN100824,2026-10-30 14:14:04,CUST1211,IRCTC,UPI,Kotak,Delhi,3645.77,Success,Settled
+TXN100097,2026-10-30 17:05:45,CUST1148,Croma,UPI,PNB,Mumbai,23935.56,Success,Settled
+TXN100921,2026-10-30 17:54:13,CUST1089,Croma,Net Banking,PNB,Chennai,942.77,Success,Settled
+TXN100565,2026-10-30 18:57:58,CUST1212,Uber,Net Banking,HDFC,Jaipur,1344.56,Success,Settled
+TXN100141,2026-10-30 19:02:41,CUST1156,Myntra,Wallet,ICICI,Delhi,277.38,Success,Settled
+TXN101034,2026-10-30 19:30:55,CUST1048,BigBasket,UPI,HDFC,Chennai,1265.77,Success,Settled
+TXN101035,2026-10-30 19:32:15,CUST1048,BigBasket,UPI,HDFC,Chennai,1265.77,Success,Settled
+TXN100726,2026-10-31 00:04:22,CUST1265,BigBasket,Net Banking,PNB,Bengaluru,511.76,Success,Settled
+TXN100419,2026-10-31 05:45:00,CUST1223,Flipkart,Net Banking,HDFC,Bengaluru,8637.44,Success,Settled
+TXN100420,2026-10-31 05:45:47,CUST1223,Flipkart,Net Banking,HDFC,Bengaluru,8637.44,Success,Settled
+TXN100321,2026-10-31 09:23:58,CUST1228,Reliance Digital,Wallet,SBI,Mumbai,113.03,Success,Settled
+TXN100722,2026-10-31 14:19:00,CUST1018,Myntra,UPI,HDFC,Kolkata,1326.43,Success,Settled
+TXN101200,2026-10-31 18:27:08,CUST1280,Uber,Wallet,HDFC,Delhi,766.03,Success,Settled
+TXN100972,2026-10-31 20:30:57,CUST1282,BookMyShow,UPI,PNB,Bengaluru,1459.99,Success,Unsettled
+TXN100047,2026-10-31 21:43:05,CUST1159,BookMyShow,UPI,SBI,Bengaluru,542.67,Success,Settled
+TXN100048,2026-10-31 21:43:41,CUST1159,BookMyShow,UPI,SBI,Bengaluru,542.67,Success,Settled
+TXN100138,2026-10-31 23:02:27,CUST1180,Zomato,Net Banking,PNB,Bengaluru,824.07,Success,Settled
+TXN100802,2026-11-01 00:30:59,CUST1285,Flipkart,Net Banking,SBI,Jaipur,24392.63,Success,Settled
+TXN101037,2026-11-01 04:48:45,CUST1126,Reliance Digital,Net Banking,Axis,Jaipur,633.19,Success,Settled
+TXN100455,2026-11-01 11:23:59,CUST1223,Swiggy,UPI,HDFC,Jaipur,1218.29,Success,Settled
+TXN101234,2026-11-01 15:25:42,CUST1041,Croma,Wallet,Axis,Mumbai,11437.56,Success,Settled
+TXN101109,2026-11-01 18:28:46,CUST1147,BookMyShow,UPI,SBI,Bengaluru,861.31,Success,Settled
+TXN100001,2026-11-02 03:56:41,CUST1053,Zomato,Net Banking,PNB,Mumbai,96.02,Success,Settled
+TXN101012,2026-11-03 00:38:12,CUST1005,Swiggy,UPI,HDFC,Jaipur,1127.1,Success,Settled
+TXN100500,2026-11-03 03:56:12,CUST1178,Amazon,Wallet,Axis,Pune,576.0,Success,Settled
+TXN100501,2026-11-03 03:57:05,CUST1178,Amazon,Wallet,Axis,Pune,576.0,Success,Settled
+TXN100296,2026-11-03 04:08:58,CUST1146,Zomato,Wallet,PNB,Delhi,417.36,Success,Settled
+TXN101029,2026-11-03 05:15:45,CUST1136,Croma,UPI,Axis,Pune,638.48,Success,Settled
+TXN101030,2026-11-03 05:16:43,CUST1136,Croma,UPI,Axis,Pune,638.48,Success,Settled
+TXN100586,2026-11-03 05:52:01,CUST1001,Reliance Digital,Wallet,SBI,Bengaluru,9862.09,Failed,Not Applicable
+TXN100546,2026-11-03 11:03:04,CUST1300,Uber,Net Banking,Kotak,Bengaluru,190.23,Success,Settled
+TXN100765,2026-11-03 11:24:58,CUST1099,Myntra,Credit Card,ICICI,Kolkata,705.59,Success,Settled
+TXN101052,2026-11-03 11:50:13,CUST1256,IRCTC,UPI,ICICI,Chennai,561.6,Success,Settled
+TXN100810,2026-11-03 12:38:38,CUST1089,Swiggy,Credit Card,Kotak,Kolkata,936.65,Success,Settled
+TXN100362,2026-11-03 17:00:32,CUST1005,Flipkart,Credit Card,SBI,Bengaluru,558.27,Failed,Not Applicable
+TXN100066,2026-11-03 17:46:13,CUST1222,Myntra,UPI,PNB,Kolkata,78.22,Success,Settled
+TXN100268,2026-11-03 19:45:31,CUST1125,Zomato,Debit Card,SBI,Bengaluru,1035.08,Success,Unsettled
+TXN100548,2026-11-03 22:35:06,CUST1044,Croma,Debit Card,PNB,Chennai,647.36,Success,Settled
+TXN100389,2026-11-03 23:50:37,CUST1248,Amazon,Wallet,Kotak,Kolkata,134.79,Success,Settled
+TXN100582,2026-11-04 02:39:46,CUST1212,Zomato,UPI,Kotak,Pune,1201.1,Success,Settled
+TXN100932,2026-11-04 04:08:33,CUST1074,Amazon,Debit Card,SBI,Mumbai,1149.67,Failed,Not Applicable
+TXN100018,2026-11-04 04:39:04,CUST1116,Myntra,UPI,ICICI,Delhi,690.86,Success,Settled
+TXN100405,2026-11-04 05:37:19,CUST1299,Amazon,Debit Card,PNB,Chennai,427.92,Success,Settled
+TXN100523,2026-11-04 15:41:52,CUST1127,BookMyShow,UPI,HDFC,Jaipur,342.38,Success,Settled
+TXN100999,2026-11-04 17:48:08,CUST1056,Reliance Digital,UPI,HDFC,Hyderabad,2397.97,Success,Settled
+TXN101137,2026-11-05 02:39:39,CUST1163,Swiggy,UPI,Kotak,Pune,325.33,Success,Settled
+TXN100202,2026-11-05 09:03:04,CUST1139,BigBasket,Debit Card,PNB,Jaipur,1136.17,Success,Settled
+TXN100512,2026-11-05 16:19:14,CUST1191,Amazon,Credit Card,PNB,Chennai,3319.65,Success,Unsettled
+TXN100127,2026-11-05 17:42:56,CUST1180,Croma,UPI,SBI,Bengaluru,1557.75,Failed,Not Applicable
+TXN100103,2026-11-05 19:34:23,CUST1255,IRCTC,Wallet,ICICI,Pune,29002.98,Pending,Unsettled
+TXN100297,2026-11-05 20:23:29,CUST1201,BigBasket,UPI,PNB,Delhi,355.84,Success,Settled
+TXN101219,2026-11-05 21:20:18,CUST1047,Amazon,Net Banking,SBI,Bengaluru,200.3,Success,Settled
+TXN100850,2026-11-05 22:27:17,CUST1207,Myntra,Wallet,PNB,Jaipur,549.34,Success,Settled
+TXN100448,2026-11-06 00:59:32,CUST1190,Amazon,Wallet,HDFC,Chennai,5042.01,Success,Settled
+TXN100223,2026-11-06 04:44:39,CUST1018,IRCTC,Credit Card,Kotak,Delhi,511.19,Success,Settled
+TXN100901,2026-11-06 04:53:14,CUST1024,Flipkart,Wallet,PNB,Hyderabad,3479.91,Success,Settled
+TXN100753,2026-11-06 07:48:31,CUST1237,Croma,UPI,SBI,Chennai,476.36,Success,Settled
+TXN100435,2026-11-06 16:18:20,CUST1082,Flipkart,UPI,Kotak,Bengaluru,685.99,Success,Settled
+TXN100393,2026-11-06 21:06:56,CUST1081,Reliance Digital,Debit Card,Axis,Kolkata,33925.32,Success,Settled
+TXN100615,2026-11-07 01:17:15,CUST1252,IRCTC,Credit Card,Axis,Chennai,36661.61,Success,Settled
+TXN101106,2026-11-07 04:20:27,CUST1119,Zomato,Wallet,PNB,Pune,779.18,Success,Settled
+TXN101157,2026-11-07 09:48:20,CUST1087,BigBasket,UPI,Kotak,Delhi,263.04,Success,Settled
+TXN100793,2026-11-07 13:28:26,CUST1210,Uber,Credit Card,SBI,Chennai,274.53,Success,Settled
+TXN101020,2026-11-07 16:55:50,CUST1163,BookMyShow,UPI,SBI,Kolkata,947.78,Success,Unsettled
+TXN101221,2026-11-07 19:08:29,CUST1069,IRCTC,Credit Card,ICICI,Jaipur,673.51,Success,Settled
+TXN100211,2026-11-07 22:57:30,CUST1128,Zomato,UPI,ICICI,Chennai,326.08,Success,Settled
+TXN100584,2026-11-08 00:35:11,CUST1059,Zomato,Debit Card,Kotak,Kolkata,1124.69,Success,Settled
+TXN100392,2026-11-08 01:42:03,CUST1222,Myntra,Net Banking,PNB,Pune,807.5,Success,Settled
+TXN100407,2026-11-08 03:36:39,CUST1147,Swiggy,Net Banking,ICICI,Bengaluru,347.86,Success,Settled
+TXN100865,2026-11-08 08:54:51,CUST1111,Swiggy,Net Banking,HDFC,Pune,1035.43,Success,Settled
+TXN100109,2026-11-08 13:20:06,CUST1056,BigBasket,Net Banking,SBI,Kolkata,901.77,Success,Unsettled
+TXN100468,2026-11-09 05:30:45,CUST1162,Reliance Digital,Credit Card,Kotak,Jaipur,419.5,Success,Settled
+TXN100294,2026-11-09 11:41:15,CUST1078,Amazon,Credit Card,Kotak,Kolkata,101.31,Success,Settled
+TXN100916,2026-11-09 15:14:12,CUST1271,Uber,Net Banking,ICICI,Jaipur,1486.05,Success,Settled
+TXN100566,2026-11-09 16:37:48,CUST1170,Myntra,Wallet,ICICI,Mumbai,859.46,Success,Settled
+TXN100131,2026-11-09 16:43:28,CUST1004,Reliance Digital,UPI,ICICI,Pune,494.85,Success,Settled
+TXN100264,2026-11-09 22:57:29,CUST1248,BookMyShow,UPI,ICICI,Chennai,1054.23,Success,Unsettled
+TXN100215,2026-11-10 02:37:23,CUST1186,BookMyShow,UPI,Kotak,Mumbai,1317.31,Success,Settled
+TXN100367,2026-11-10 04:33:06,CUST1208,Amazon,Credit Card,PNB,Delhi,3552.68,Failed,Not Applicable
+TXN101140,2026-11-10 05:45:56,CUST1172,IRCTC,Credit Card,PNB,Hyderabad,103.54,Success,Settled
+TXN101073,2026-11-10 07:45:07,CUST1007,Zomato,Net Banking,Axis,Chennai,299.97,Success,Settled
+TXN101111,2026-11-10 12:02:01,CUST1243,Croma,Debit Card,ICICI,Hyderabad,768.31,Success,Settled
+TXN100652,2026-11-10 12:13:48,CUST1011,Ola,UPI,SBI,Mumbai,1401.68,Success,Settled
+TXN100653,2026-11-10 12:14:22,CUST1011,Ola,UPI,SBI,Mumbai,1401.68,Success,Settled
+TXN100961,2026-11-10 14:49:52,CUST1186,Ola,Net Banking,Kotak,Hyderabad,1169.47,Success,Settled
+TXN100631,2026-11-11 01:28:02,CUST1028,Uber,Net Banking,ICICI,Jaipur,776.42,Success,Settled
+TXN100381,2026-11-11 03:46:48,CUST1071,Reliance Digital,Credit Card,HDFC,Mumbai,8534.29,Success,Settled
+TXN100727,2026-11-11 03:50:32,CUST1168,IRCTC,Wallet,ICICI,Pune,21742.79,Success,Settled
+TXN101078,2026-11-11 03:59:08,CUST1113,Ola,Net Banking,SBI,Hyderabad,1108.63,Success,Unsettled
+TXN100378,2026-11-11 08:37:38,CUST1207,Amazon,UPI,SBI,Pune,307.05,Success,Settled
+TXN101175,2026-11-11 14:38:19,CUST1139,Flipkart,Wallet,HDFC,Mumbai,3949.64,Success,Settled
+TXN100540,2026-11-11 14:58:14,CUST1192,Uber,UPI,Axis,Kolkata,253.08,Success,Settled
+TXN100913,2026-11-11 17:06:30,CUST1111,Zomato,Credit Card,ICICI,Chennai,453.77,Success,Settled
+TXN100563,2026-11-11 23:42:45,CUST1282,BigBasket,UPI,HDFC,Mumbai,426.36,Success,Settled
+TXN100758,2026-11-12 01:00:00,CUST1097,Reliance Digital,Wallet,HDFC,Pune,346.25,Success,Settled
+TXN100476,2026-11-12 02:09:52,CUST1134,Amazon,UPI,ICICI,Jaipur,21678.88,Success,Settled
+TXN100408,2026-11-12 02:24:18,CUST1232,BigBasket,UPI,Kotak,Pune,353.76,Success,Settled
+TXN100817,2026-11-12 13:32:52,CUST1027,Reliance Digital,Wallet,ICICI,Chennai,1862.27,Success,Settled
+TXN100988,2026-11-12 15:34:31,CUST1197,IRCTC,Credit Card,Kotak,Kolkata,9837.74,Failed,Not Applicable
+TXN100927,2026-11-12 23:56:27,CUST1083,Amazon,UPI,Kotak,Jaipur,53.99,Success,Settled
+TXN100558,2026-11-13 02:48:01,CUST1148,Flipkart,Credit Card,Kotak,Hyderabad,30540.5,Success,Settled
+TXN100878,2026-11-13 04:53:27,CUST1252,Croma,UPI,SBI,Delhi,216.83,Success,Settled
+TXN100347,2026-11-13 05:47:23,CUST1117,Reliance Digital,Debit Card,HDFC,Chennai,3606.19,Pending,Unsettled
+TXN100966,2026-11-13 06:53:10,CUST1254,Amazon,Net Banking,Kotak,Mumbai,7127.77,Success,Settled
+TXN100044,2026-11-13 09:13:36,CUST1195,BigBasket,Net Banking,PNB,Bengaluru,858.35,Success,Settled
+TXN100241,2026-11-13 09:21:24,CUST1195,Flipkart,Credit Card,Kotak,Kolkata,7821.59,Success,Settled
+TXN100485,2026-11-13 11:09:29,CUST1289,Ola,Credit Card,Kotak,Jaipur,314.93,Success,Settled
+TXN100196,2026-11-14 00:39:50,CUST1212,Zomato,Net Banking,SBI,Chennai,334.73,Success,Settled
+TXN100719,2026-11-14 01:06:39,CUST1122,Myntra,Wallet,Axis,Chennai,1360.55,Success,Settled
+TXN100720,2026-11-14 01:07:34,CUST1122,Myntra,Wallet,Axis,Chennai,1360.55,Success,Settled
+TXN100778,2026-11-14 01:55:11,CUST1177,Ola,UPI,ICICI,Bengaluru,1317.91,Success,Settled
+TXN100031,2026-11-14 14:44:01,CUST1271,BigBasket,UPI,PNB,Jaipur,940.82,Pending,Unsettled
+TXN100282,2026-11-14 17:07:42,CUST1049,BigBasket,UPI,Axis,Delhi,476.64,Success,Settled
+TXN100334,2026-11-14 20:07:22,CUST1203,Amazon,Debit Card,HDFC,Hyderabad,630.77,Success,Unsettled
+TXN100200,2026-11-14 21:04:35,CUST1141,Flipkart,UPI,HDFC,Chennai,21793.12,Failed,Not Applicable
+TXN100536,2026-11-14 22:10:25,CUST1075,Ola,Net Banking,Kotak,Bengaluru,1369.77,Success,Settled
+TXN101195,2026-11-15 03:20:18,CUST1041,Uber,Debit Card,SBI,Bengaluru,571.19,Success,Settled
+TXN100145,2026-11-15 09:45:22,CUST1187,Uber,UPI,ICICI,Chennai,1487.02,Success,Settled
+TXN100414,2026-11-15 10:02:06,CUST1267,Myntra,UPI,Kotak,Bengaluru,816.57,Failed,Not Applicable
+TXN100042,2026-11-15 15:10:43,CUST1101,IRCTC,UPI,Axis,Mumbai,23845.82,Failed,Not Applicable
+TXN100741,2026-11-15 16:18:55,CUST1076,Ola,UPI,ICICI,Mumbai,758.69,Success,Settled
+TXN100175,2026-11-15 18:41:54,CUST1081,Zomato,Net Banking,PNB,Bengaluru,852.0,Success,Settled
+TXN100856,2026-11-15 19:18:33,CUST1235,Reliance Digital,UPI,SBI,Delhi,37870.4,Success,Settled
+TXN100579,2026-11-15 21:50:45,CUST1074,Uber,Wallet,Kotak,Jaipur,737.59,Failed,Not Applicable
+TXN100786,2026-11-16 04:29:05,CUST1190,IRCTC,Net Banking,Kotak,Chennai,671.33,Success,Settled
+TXN100591,2026-11-16 05:06:20,CUST1197,IRCTC,Wallet,ICICI,Chennai,354.52,Success,Settled
+TXN100248,2026-11-16 11:19:35,CUST1079,Zomato,Net Banking,Axis,Hyderabad,178.13,Success,Settled
+TXN100734,2026-11-16 12:23:11,CUST1121,IRCTC,Credit Card,ICICI,Delhi,581.34,Success,Settled
+TXN100735,2026-11-16 12:24:20,CUST1121,IRCTC,Credit Card,ICICI,Delhi,581.34,Success,Settled
+TXN100689,2026-11-16 13:07:19,CUST1205,BookMyShow,UPI,Axis,Chennai,914.86,Success,Settled
+TXN100572,2026-11-16 13:58:39,CUST1045,Ola,UPI,Axis,Delhi,226.8,Success,Settled
+TXN101138,2026-11-16 18:02:32,CUST1181,BigBasket,Debit Card,PNB,Delhi,1464.41,Success,Settled
+TXN100775,2026-11-16 21:04:20,CUST1220,IRCTC,Credit Card,Axis,Kolkata,10306.39,Success,Settled
+TXN100185,2026-11-17 11:48:49,CUST1205,Myntra,UPI,ICICI,Mumbai,1117.25,Failed,Not Applicable
+TXN100052,2026-11-17 16:03:34,CUST1229,Ola,UPI,PNB,Kolkata,674.51,Failed,Not Applicable
+TXN100636,2026-11-17 18:36:36,CUST1144,Flipkart,UPI,HDFC,Kolkata,524.02,Success,Settled
+TXN101188,2026-11-17 20:03:00,CUST1035,Amazon,UPI,ICICI,Pune,3803.34,Success,Settled
+TXN100309,2026-11-17 20:47:06,CUST1258,Myntra,Net Banking,HDFC,Bengaluru,450.61,Success,Settled
+TXN100236,2026-11-17 20:54:15,CUST1278,Ola,Net Banking,HDFC,Delhi,763.18,Failed,Not Applicable
+TXN100474,2026-11-17 23:14:36,CUST1101,BigBasket,UPI,PNB,Bengaluru,1217.89,Success,Settled
+TXN101176,2026-11-18 05:17:23,CUST1201,Croma,UPI,Kotak,Jaipur,5515.96,Success,Settled
+TXN100233,2026-11-18 06:41:28,CUST1161,Uber,Credit Card,HDFC,Pune,1156.75,Success,Settled
+TXN100995,2026-11-18 07:21:41,CUST1057,Myntra,UPI,HDFC,Delhi,699.32,Success,Settled
+TXN100807,2026-11-18 19:05:19,CUST1108,Ola,Debit Card,Kotak,Hyderabad,1498.3,Failed,Not Applicable
+TXN100876,2026-11-18 20:10:56,CUST1069,BookMyShow,UPI,ICICI,Delhi,1483.51,Success,Settled
+TXN101003,2026-11-18 21:57:06,CUST1209,Myntra,Net Banking,Kotak,Mumbai,1462.35,Success,Settled
+TXN100987,2026-11-19 02:42:12,CUST1198,BigBasket,UPI,ICICI,Kolkata,268.32,Success,Settled
+TXN100351,2026-11-19 04:32:44,CUST1142,Zomato,Debit Card,Axis,Delhi,185.32,Success,Settled
+TXN100022,2026-11-19 09:43:16,CUST1275,Myntra,Credit Card,SBI,Chennai,1212.85,Success,Settled
+TXN100660,2026-11-19 11:15:36,CUST1021,Uber,UPI,PNB,Mumbai,547.71,Success,Settled
+TXN100977,2026-11-19 15:37:23,CUST1097,Amazon,UPI,SBI,Mumbai,535.67,Success,Settled
+TXN100885,2026-11-19 19:45:52,CUST1192,Croma,Credit Card,Axis,Jaipur,2499.13,Pending,Unsettled
+TXN101222,2026-11-19 19:46:50,CUST1114,IRCTC,Debit Card,SBI,Pune,17140.35,Success,Settled
+TXN101014,2026-11-20 02:19:59,CUST1222,Zomato,UPI,Axis,Hyderabad,1381.14,Failed,Not Applicable
+TXN101086,2026-11-20 08:16:30,CUST1198,Flipkart,Credit Card,Axis,Mumbai,374.04,Success,Settled
+TXN101124,2026-11-20 18:22:01,CUST1228,Myntra,Net Banking,ICICI,Hyderabad,1352.6,Failed,Not Applicable
+TXN100748,2026-11-20 21:29:33,CUST1050,BigBasket,Wallet,ICICI,Pune,1361.38,Success,Settled
+TXN100640,2026-11-20 22:50:31,CUST1294,Flipkart,UPI,Axis,Delhi,12784.23,Failed,Not Applicable
+TXN100691,2026-11-21 06:23:22,CUST1092,Swiggy,Credit Card,Kotak,Hyderabad,1255.65,Success,Settled
+TXN100875,2026-11-21 06:55:30,CUST1193,IRCTC,UPI,PNB,Delhi,3403.02,Success,Settled
+TXN101208,2026-11-21 07:50:38,CUST1116,Amazon,Wallet,SBI,Jaipur,2393.1,Success,Settled
+TXN100944,2026-11-21 11:54:39,CUST1230,Reliance Digital,UPI,PNB,Pune,35811.62,Success,Settled
+TXN100078,2026-11-21 17:03:58,CUST1042,Zomato,UPI,SBI,Bengaluru,1424.53,Success,Settled
+TXN100938,2026-11-21 22:41:42,CUST1005,Reliance Digital,Net Banking,Kotak,Bengaluru,3033.06,Success,Settled
+TXN100118,2026-11-22 00:39:24,CUST1258,IRCTC,UPI,Kotak,Delhi,3931.79,Success,Settled
+TXN101227,2026-11-22 02:16:24,CUST1172,Reliance Digital,Wallet,Kotak,Hyderabad,36787.38,Success,Settled
+TXN100112,2026-11-22 07:17:02,CUST1051,Croma,Wallet,Axis,Chennai,759.48,Failed,Not Applicable
+TXN100396,2026-11-22 17:03:55,CUST1156,Reliance Digital,Debit Card,Kotak,Pune,6254.12,Success,Settled
+TXN100924,2026-11-22 17:37:33,CUST1223,Zomato,UPI,Kotak,Bengaluru,1203.85,Success,Settled
+TXN100755,2026-11-23 01:24:32,CUST1010,BookMyShow,UPI,Axis,Mumbai,433.42,Success,Settled
+TXN100756,2026-11-23 01:26:00,CUST1010,BookMyShow,UPI,Axis,Mumbai,433.42,Success,Settled
+TXN100951,2026-11-23 01:41:48,CUST1203,IRCTC,Credit Card,PNB,Hyderabad,54.36,Success,Settled
+TXN100426,2026-11-23 07:18:53,CUST1073,Croma,UPI,SBI,Pune,19442.91,Failed,Not Applicable
+TXN100556,2026-11-23 12:09:11,CUST1166,BookMyShow,UPI,Axis,Mumbai,578.67,Success,Settled
+TXN100895,2026-11-23 14:51:38,CUST1056,Amazon,Wallet,PNB,Bengaluru,1605.92,Success,Settled
+TXN100967,2026-11-23 18:38:42,CUST1140,Ola,UPI,SBI,Delhi,613.18,Success,Settled
+TXN100053,2026-11-23 23:32:01,CUST1040,Flipkart,Net Banking,ICICI,Pune,1964.71,Success,Settled
+TXN100521,2026-11-24 04:29:22,CUST1202,BookMyShow,UPI,SBI,Hyderabad,888.37,Success,Settled
+TXN100642,2026-11-24 05:36:03,CUST1184,Swiggy,UPI,SBI,Mumbai,1058.15,Success,Settled
+TXN100643,2026-11-24 05:37:33,CUST1184,Swiggy,UPI,SBI,Mumbai,1058.15,Success,Settled
+TXN100212,2026-11-24 08:45:38,CUST1006,BigBasket,UPI,PNB,Hyderabad,1433.81,Success,Settled
+TXN100231,2026-11-24 11:26:09,CUST1204,Uber,UPI,Kotak,Hyderabad,1376.8,Success,Settled
+TXN100578,2026-11-24 18:01:02,CUST1240,Uber,UPI,Axis,Jaipur,877.62,Success,Settled
+TXN100847,2026-11-25 03:37:56,CUST1117,Reliance Digital,UPI,PNB,Pune,58.92,Failed,Not Applicable
+TXN100882,2026-11-25 08:32:09,CUST1132,BigBasket,Credit Card,Axis,Jaipur,917.06,Success,Settled
+TXN100649,2026-11-25 17:59:07,CUST1177,Flipkart,Credit Card,Axis,Mumbai,4571.32,Success,Settled
+TXN100014,2026-11-25 23:00:04,CUST1192,Amazon,Wallet,SBI,Delhi,26885.51,Success,Settled
+TXN100773,2026-11-25 23:00:46,CUST1079,Ola,Net Banking,ICICI,Hyderabad,777.68,Failed,Not Applicable
+TXN101129,2026-11-26 03:49:13,CUST1173,Myntra,Wallet,ICICI,Pune,1409.6,Failed,Not Applicable
+TXN100084,2026-11-26 04:20:44,CUST1224,Amazon,Net Banking,Axis,Mumbai,402.88,Pending,Unsettled
+TXN100155,2026-11-26 04:22:55,CUST1231,Amazon,UPI,HDFC,Chennai,4602.29,Success,Settled
+TXN100004,2026-11-26 06:08:25,CUST1177,Myntra,Debit Card,ICICI,Delhi,207.18,Success,Settled
+TXN100132,2026-11-26 09:14:52,CUST1221,BigBasket,UPI,SBI,Chennai,476.8,Success,Settled
+TXN100469,2026-11-26 09:43:14,CUST1028,Ola,Debit Card,Axis,Kolkata,463.58,Success,Settled
+TXN100953,2026-11-26 10:19:41,CUST1011,IRCTC,UPI,SBI,Hyderabad,4678.96,Success,Unsettled
+TXN100056,2026-11-26 15:55:45,CUST1200,BookMyShow,Wallet,Axis,Pune,607.75,Success,Settled
+TXN100450,2026-11-26 17:09:40,CUST1004,Flipkart,Debit Card,Kotak,Mumbai,25940.23,Success,Settled
+TXN100573,2026-11-26 18:39:30,CUST1165,Reliance Digital,UPI,SBI,Jaipur,31547.28,Failed,Not Applicable
+TXN100511,2026-11-26 19:08:22,CUST1086,Reliance Digital,Wallet,SBI,Chennai,3632.87,Failed,Not Applicable
+TXN100673,2026-11-26 19:52:50,CUST1155,Reliance Digital,UPI,PNB,Hyderabad,31342.0,Success,Settled
+TXN100867,2026-11-26 23:00:41,CUST1008,Flipkart,UPI,SBI,Mumbai,746.62,Success,Settled
+TXN100954,2026-11-27 00:16:23,CUST1149,Reliance Digital,UPI,Axis,Mumbai,16974.93,Success,Settled
+TXN100495,2026-11-27 03:49:05,CUST1102,Croma,Credit Card,PNB,Mumbai,20503.63,Pending,Unsettled
+TXN100204,2026-11-27 16:01:48,CUST1244,Amazon,Credit Card,PNB,Pune,3111.48,Success,Settled
+TXN100747,2026-11-27 16:32:58,CUST1079,IRCTC,UPI,ICICI,Kolkata,4379.85,Success,Settled
+TXN100873,2026-11-27 19:00:51,CUST1247,Croma,UPI,ICICI,Delhi,31660.07,Success,Settled
+TXN101192,2026-11-27 21:40:53,CUST1243,BookMyShow,UPI,SBI,Delhi,930.88,Pending,Unsettled
+TXN100777,2026-11-27 23:31:02,CUST1267,Amazon,UPI,Axis,Chennai,6298.28,Success,Settled
+TXN100225,2026-11-28 00:17:20,CUST1141,Reliance Digital,UPI,Kotak,Bengaluru,35669.04,Success,Settled
+TXN101212,2026-11-28 04:20:49,CUST1244,Flipkart,UPI,Axis,Hyderabad,243.66,Success,Settled
+TXN100648,2026-11-28 05:07:23,CUST1298,Flipkart,Wallet,PNB,Pune,23887.18,Success,Unsettled
+TXN101168,2026-11-28 05:37:06,CUST1211,Uber,Net Banking,SBI,Delhi,1269.77,Failed,Not Applicable
+TXN100782,2026-11-28 07:50:12,CUST1057,BigBasket,Net Banking,HDFC,Hyderabad,1106.17,Pending,Unsettled
+TXN100679,2026-11-28 10:19:40,CUST1263,Uber,Debit Card,HDFC,Kolkata,1150.56,Success,Settled
+TXN101004,2026-11-28 12:02:32,CUST1238,Amazon,UPI,PNB,Mumbai,67.76,Success,Settled
+TXN101076,2026-11-28 12:57:26,CUST1252,Zomato,Net Banking,ICICI,Jaipur,203.99,Success,Settled
+TXN100822,2026-11-28 15:15:16,CUST1297,BookMyShow,UPI,HDFC,Delhi,952.18,Success,Settled
+TXN100312,2026-11-28 15:53:26,CUST1120,Flipkart,Debit Card,ICICI,Delhi,599.35,Success,Settled
+TXN100504,2026-11-28 16:02:22,CUST1123,Reliance Digital,UPI,PNB,Mumbai,35902.63,Failed,Not Applicable
+TXN100915,2026-11-28 16:36:09,CUST1082,Amazon,UPI,Kotak,Chennai,15468.56,Failed,Not Applicable
+TXN100375,2026-11-29 09:54:35,CUST1220,Zomato,Credit Card,Axis,Delhi,246.34,Success,Settled
+TXN100612,2026-11-29 14:28:17,CUST1031,Zomato,UPI,ICICI,Bengaluru,459.29,Success,Settled
+TXN100682,2026-11-29 14:48:06,CUST1099,Croma,UPI,SBI,Delhi,7391.8,Success,Settled
+TXN100616,2026-11-29 15:25:49,CUST1247,Zomato,UPI,Kotak,Hyderabad,837.79,Success,Unsettled
+TXN100400,2026-11-29 17:40:58,CUST1231,Flipkart,Credit Card,PNB,Bengaluru,19506.46,Success,Settled
+TXN100629,2026-11-29 23:06:04,CUST1061,BigBasket,Debit Card,HDFC,Hyderabad,560.91,Success,Settled
+TXN100936,2026-11-29 23:48:10,CUST1251,Zomato,UPI,Kotak,Hyderabad,313.05,Success,Settled
+TXN100288,2026-11-30 05:11:27,CUST1081,Uber,Credit Card,Axis,Delhi,83.45,Failed,Not Applicable
+TXN100025,2026-11-30 06:02:01,CUST1285,Uber,Net Banking,PNB,Kolkata,470.76,Success,Settled
+TXN100382,2026-11-30 09:14:49,CUST1268,Zomato,UPI,ICICI,Chennai,776.74,Success,Settled
+TXN100908,2026-11-30 10:44:48,CUST1133,Ola,UPI,ICICI,Mumbai,1451.4,Success,Settled
+TXN100041,2026-11-30 17:01:15,CUST1060,Myntra,Credit Card,Kotak,Pune,688.41,Pending,Unsettled
+TXN101207,2026-12-01 03:46:45,CUST1127,Swiggy,UPI,PNB,Pune,373.24,Success,Settled
+TXN100529,2026-12-01 05:53:05,CUST1185,Croma,Wallet,HDFC,Delhi,513.47,Success,Settled
+TXN100091,2026-12-01 09:41:44,CUST1297,IRCTC,Net Banking,Axis,Bengaluru,304.91,Success,Settled
+TXN100210,2026-12-01 13:14:39,CUST1208,BigBasket,Wallet,Axis,Hyderabad,877.6,Success,Settled
+TXN100839,2026-12-01 14:18:51,CUST1266,Reliance Digital,Credit Card,SBI,Hyderabad,18584.05,Success,Settled
+TXN100625,2026-12-02 00:07:18,CUST1087,Flipkart,Net Banking,ICICI,Bengaluru,623.17,Success,Settled
+TXN100298,2026-12-02 03:16:25,CUST1007,Flipkart,UPI,ICICI,Bengaluru,22485.39,Success,Settled
+TXN100922,2026-12-02 10:29:02,CUST1228,Reliance Digital,UPI,HDFC,Mumbai,35271.35,Success,Settled
+TXN100286,2026-12-02 12:07:40,CUST1109,Ola,Credit Card,ICICI,Hyderabad,632.71,Pending,Unsettled
+TXN100277,2026-12-02 13:04:25,CUST1254,Flipkart,Debit Card,Kotak,Mumbai,269.07,Success,Settled
+TXN100417,2026-12-02 14:35:29,CUST1265,Zomato,Wallet,ICICI,Kolkata,615.66,Success,Settled
+TXN100904,2026-12-02 17:27:14,CUST1240,Zomato,UPI,Axis,Mumbai,493.94,Success,Settled
+TXN100598,2026-12-02 23:59:23,CUST1156,BigBasket,Net Banking,Kotak,Jaipur,476.46,Success,Settled
+TXN100166,2026-12-03 05:12:20,CUST1198,Myntra,UPI,SBI,Kolkata,689.21,Success,Settled
+TXN100602,2026-12-03 05:20:36,CUST1075,Ola,Debit Card,SBI,Kolkata,1301.3,Success,Settled
+TXN100170,2026-12-03 13:22:40,CUST1065,Croma,UPI,SBI,Hyderabad,9997.28,Success,Settled
+TXN100449,2026-12-03 18:59:23,CUST1295,Uber,UPI,Axis,Bengaluru,1196.96,Success,Settled
+TXN100527,2026-12-04 04:13:12,CUST1276,Zomato,UPI,SBI,Jaipur,499.37,Success,Settled
+TXN100108,2026-12-04 05:39:00,CUST1275,Ola,UPI,Axis,Hyderabad,586.72,Success,Settled
+TXN100009,2026-12-04 07:47:07,CUST1291,Myntra,Net Banking,ICICI,Pune,637.68,Success,Settled
+TXN100184,2026-12-04 18:31:13,CUST1105,Reliance Digital,UPI,Kotak,Bengaluru,354.57,Success,Settled
+TXN100021,2026-12-04 19:12:31,CUST1028,IRCTC,Net Banking,PNB,Mumbai,1207.11,Success,Settled
+TXN101142,2026-12-04 21:42:44,CUST1298,Myntra,Net Banking,ICICI,Pune,795.55,Success,Settled
+TXN101049,2026-12-05 02:24:06,CUST1111,Myntra,Net Banking,ICICI,Hyderabad,678.32,Success,Settled
+TXN100914,2026-12-05 07:51:11,CUST1116,Myntra,Net Banking,PNB,Delhi,279.89,Success,Settled
+TXN100260,2026-12-05 17:34:41,CUST1056,Ola,Wallet,SBI,Hyderabad,915.1,Failed,Not Applicable
+TXN100116,2026-12-05 21:06:05,CUST1067,Flipkart,Debit Card,ICICI,Bengaluru,296.42,Success,Unsettled
+TXN101064,2026-12-06 01:29:36,CUST1160,BookMyShow,Net Banking,Axis,Bengaluru,1156.71,Success,Settled
+TXN100785,2026-12-06 06:32:40,CUST1299,Croma,UPI,ICICI,Kolkata,18218.3,Success,Settled
+TXN100871,2026-12-06 06:34:15,CUST1112,BigBasket,Credit Card,ICICI,Kolkata,995.92,Success,Settled
+TXN100488,2026-12-06 07:56:42,CUST1245,Amazon,UPI,HDFC,Chennai,2770.63,Failed,Not Applicable
+TXN100893,2026-12-06 12:39:00,CUST1269,Uber,Credit Card,PNB,Jaipur,62.27,Success,Settled
+TXN100038,2026-12-06 13:34:09,CUST1115,Uber,UPI,PNB,Pune,563.51,Success,Settled
+TXN100526,2026-12-06 20:57:27,CUST1076,Flipkart,Wallet,ICICI,Delhi,199.76,Success,Settled
+TXN100980,2026-12-06 21:20:46,CUST1289,Myntra,Credit Card,SBI,Jaipur,1287.92,Success,Settled
+TXN100671,2026-12-06 21:27:53,CUST1133,Zomato,UPI,Kotak,Delhi,597.41,Success,Settled
+TXN101098,2026-12-06 22:43:11,CUST1149,Croma,Net Banking,HDFC,Kolkata,30958.27,Success,Settled
+TXN100457,2026-12-07 06:32:34,CUST1266,Amazon,UPI,SBI,Delhi,12059.75,Failed,Not Applicable
+TXN100446,2026-12-07 07:35:20,CUST1036,Amazon,UPI,Axis,Chennai,10870.26,Success,Settled
+TXN100623,2026-12-07 08:55:19,CUST1055,Zomato,UPI,Axis,Pune,716.91,Success,Settled
+TXN100590,2026-12-07 08:59:15,CUST1222,Myntra,Net Banking,Kotak,Chennai,217.97,Success,Settled
+TXN100543,2026-12-08 01:38:57,CUST1020,IRCTC,Debit Card,HDFC,Kolkata,37869.87,Success,Settled
+TXN101204,2026-12-08 05:00:00,CUST1023,Ola,UPI,Kotak,Pune,272.42,Success,Settled
+TXN100322,2026-12-09 01:04:47,CUST1026,Myntra,UPI,Kotak,Chennai,236.44,Failed,Not Applicable
+TXN100569,2026-12-09 01:33:07,CUST1020,BigBasket,Wallet,SBI,Mumbai,371.24,Success,Settled
+TXN101093,2026-12-09 03:35:15,CUST1032,Reliance Digital,UPI,PNB,Delhi,33767.9,Success,Settled
+TXN100710,2026-12-09 05:04:45,CUST1147,Zomato,Net Banking,SBI,Jaipur,972.86,Success,Settled
+TXN100123,2026-12-09 12:20:16,CUST1067,Zomato,Debit Card,HDFC,Hyderabad,194.25,Success,Settled
+TXN101022,2026-12-09 15:46:53,CUST1216,Amazon,Net Banking,Kotak,Bengaluru,525.72,Success,Unsettled
+TXN100767,2026-12-09 18:26:15,CUST1045,Reliance Digital,Net Banking,Axis,Bengaluru,539.38,Success,Settled
+TXN101196,2026-12-09 20:52:50,CUST1251,BigBasket,Net Banking,ICICI,Mumbai,1084.34,Success,Settled
+TXN100762,2026-12-09 21:58:09,CUST1254,IRCTC,Net Banking,Kotak,Jaipur,27064.35,Success,Settled
+TXN100620,2026-12-09 23:53:17,CUST1173,Uber,Wallet,PNB,Delhi,1451.87,Success,Settled
+TXN100738,2026-12-10 02:28:07,CUST1145,BigBasket,UPI,Kotak,Jaipur,1136.87,Failed,Not Applicable
+TXN100654,2026-12-10 03:08:14,CUST1168,Ola,Credit Card,Kotak,Kolkata,988.33,Success,Settled
+TXN100926,2026-12-10 13:22:24,CUST1107,BookMyShow,Net Banking,HDFC,Bengaluru,836.13,Success,Settled
+TXN100361,2026-12-10 15:44:58,CUST1198,BigBasket,UPI,SBI,Pune,1138.5,Success,Settled
+TXN100299,2026-12-10 21:53:56,CUST1242,BookMyShow,Wallet,HDFC,Delhi,666.04,Success,Settled
+TXN100157,2026-12-10 22:50:41,CUST1242,Croma,Net Banking,SBI,Kolkata,4123.8,Failed,Not Applicable
+TXN100714,2026-12-11 01:48:01,CUST1268,Croma,Net Banking,Kotak,Jaipur,24984.07,Failed,Not Applicable
+TXN100557,2026-12-11 18:06:27,CUST1141,Ola,UPI,Kotak,Chennai,153.49,Success,Settled
+TXN100494,2026-12-11 19:12:38,CUST1129,Amazon,Wallet,Axis,Delhi,4057.74,Success,Settled
+TXN101026,2026-12-12 02:24:44,CUST1051,Reliance Digital,UPI,HDFC,Mumbai,14913.69,Failed,Not Applicable
+TXN100329,2026-12-12 03:00:53,CUST1181,Amazon,Debit Card,Kotak,Bengaluru,33217.36,Success,Settled
+TXN101220,2026-12-12 05:06:01,CUST1282,Myntra,Net Banking,Axis,Pune,67.12,Success,Settled
+TXN100303,2026-12-12 08:49:38,CUST1090,Flipkart,UPI,HDFC,Bengaluru,1162.09,Success,Settled
+TXN101000,2026-12-12 09:29:06,CUST1034,Myntra,UPI,Kotak,Delhi,100.39,Success,Settled
+TXN101134,2026-12-12 14:04:05,CUST1246,Amazon,Net Banking,Kotak,Pune,382.86,Pending,Unsettled
+TXN100024,2026-12-12 19:12:31,CUST1085,Flipkart,Credit Card,HDFC,Chennai,2839.69,Failed,Not Applicable
+TXN100244,2026-12-13 03:16:47,CUST1204,Myntra,UPI,ICICI,Bengaluru,82.55,Success,Settled
+TXN100358,2026-12-13 07:19:25,CUST1103,Ola,Wallet,HDFC,Pune,1326.24,Success,Settled
+TXN100174,2026-12-13 14:27:30,CUST1228,Zomato,UPI,PNB,Hyderabad,710.94,Failed,Not Applicable
+TXN100102,2026-12-13 16:49:53,CUST1152,Uber,Net Banking,ICICI,Delhi,213.58,Success,Settled
+TXN100454,2026-12-14 00:35:01,CUST1174,Reliance Digital,Wallet,Kotak,Delhi,139.31,Success,Settled
+TXN100686,2026-12-14 02:17:34,CUST1189,IRCTC,UPI,HDFC,Kolkata,1092.36,Failed,Not Applicable
+TXN100931,2026-12-14 05:38:45,CUST1217,Flipkart,UPI,Kotak,Jaipur,3329.01,Success,Settled
+TXN100638,2026-12-14 09:47:13,CUST1243,Ola,Wallet,Axis,Jaipur,764.47,Pending,Unsettled
+TXN100639,2026-12-14 09:48:12,CUST1243,Ola,Wallet,Axis,Jaipur,764.47,Pending,Unsettled
+TXN101202,2026-12-14 14:03:30,CUST1009,Ola,UPI,PNB,Hyderabad,459.57,Failed,Not Applicable
+TXN100941,2026-12-14 14:12:13,CUST1047,Zomato,Net Banking,HDFC,Mumbai,1424.33,Success,Settled
+TXN101184,2026-12-14 17:36:45,CUST1007,Croma,UPI,Kotak,Mumbai,8676.54,Success,Settled
+TXN100432,2026-12-14 17:53:44,CUST1010,Amazon,Wallet,Kotak,Delhi,30674.06,Success,Settled
+TXN100695,2026-12-15 01:34:17,CUST1160,BigBasket,Net Banking,Axis,Kolkata,1333.97,Success,Settled
+TXN101160,2026-12-15 20:52:29,CUST1114,Amazon,Net Banking,HDFC,Hyderabad,3872.86,Success,Settled
+TXN100187,2026-12-16 00:37:30,CUST1264,Amazon,Credit Card,Axis,Jaipur,660.11,Success,Settled
+TXN100937,2026-12-16 01:02:55,CUST1088,BigBasket,UPI,Axis,Bengaluru,854.22,Success,Settled
+TXN100117,2026-12-16 05:56:23,CUST1166,Swiggy,UPI,SBI,Jaipur,249.8,Success,Settled
+TXN100283,2026-12-16 08:44:04,CUST1202,Reliance Digital,Credit Card,SBI,Jaipur,13738.7,Success,Settled
+TXN100199,2026-12-16 11:33:45,CUST1286,Croma,UPI,SBI,Jaipur,4175.34,Success,Settled
+TXN100243,2026-12-16 13:43:04,CUST1279,Croma,Debit Card,PNB,Delhi,715.67,Success,Settled
+TXN100645,2026-12-17 05:43:32,CUST1037,Myntra,Credit Card,PNB,Hyderabad,962.61,Success,Settled
+TXN100592,2026-12-17 11:14:35,CUST1224,Reliance Digital,UPI,HDFC,Bengaluru,144.16,Success,Settled
+TXN100305,2026-12-17 14:37:08,CUST1172,BigBasket,Wallet,Axis,Jaipur,1115.43,Success,Settled
+TXN100386,2026-12-17 17:47:23,CUST1219,Swiggy,Net Banking,HDFC,Mumbai,1287.24,Success,Settled
+TXN101171,2026-12-18 00:41:39,CUST1277,Amazon,UPI,PNB,Delhi,8861.05,Success,Settled
+TXN101149,2026-12-18 04:20:47,CUST1284,Uber,Net Banking,Axis,Mumbai,82.34,Success,Settled
+TXN100369,2026-12-18 04:45:42,CUST1133,Ola,Net Banking,Kotak,Bengaluru,320.84,Success,Settled
+TXN100285,2026-12-18 08:35:42,CUST1048,Myntra,Net Banking,Axis,Hyderabad,714.76,Success,Settled
+TXN100544,2026-12-18 10:41:26,CUST1021,Swiggy,Debit Card,Axis,Delhi,1324.0,Success,Settled
+TXN100533,2026-12-18 14:55:58,CUST1116,IRCTC,UPI,ICICI,Chennai,6031.31,Failed,Not Applicable
+TXN100694,2026-12-18 21:40:58,CUST1236,Zomato,UPI,HDFC,Bengaluru,612.43,Success,Settled
+TXN101107,2026-12-19 00:37:03,CUST1020,Amazon,Wallet,PNB,Mumbai,596.12,Success,Settled
+TXN100868,2026-12-19 07:45:03,CUST1086,Zomato,UPI,Axis,Mumbai,1207.57,Success,Settled
+TXN100530,2026-12-19 12:57:11,CUST1273,Reliance Digital,UPI,SBI,Pune,22798.91,Success,Settled
+TXN100110,2026-12-19 16:49:58,CUST1238,Ola,Net Banking,ICICI,Chennai,532.33,Success,Settled
+TXN100340,2026-12-19 18:18:39,CUST1296,IRCTC,Net Banking,PNB,Pune,419.81,Success,Settled
+TXN100619,2026-12-19 21:23:49,CUST1251,Reliance Digital,Credit Card,HDFC,Jaipur,378.49,Success,Settled
+TXN100749,2026-12-19 22:19:25,CUST1223,IRCTC,Net Banking,Axis,Mumbai,3164.84,Success,Settled
+TXN100425,2026-12-20 05:37:03,CUST1294,Croma,Debit Card,Axis,Mumbai,5390.26,Success,Settled
+TXN100900,2026-12-20 10:14:33,CUST1232,Amazon,Debit Card,PNB,Kolkata,23572.03,Success,Settled
+TXN100122,2026-12-20 10:48:14,CUST1131,Flipkart,UPI,SBI,Kolkata,18955.56,Success,Settled
+TXN101048,2026-12-20 17:08:09,CUST1272,Swiggy,UPI,Axis,Delhi,1439.66,Success,Settled
+TXN100387,2026-12-20 21:03:41,CUST1169,Swiggy,UPI,Axis,Jaipur,73.93,Success,Settled
+TXN100434,2026-12-21 02:24:00,CUST1262,BookMyShow,UPI,Axis,Hyderabad,1115.85,Success,Settled
+TXN101115,2026-12-21 04:07:41,CUST1135,Zomato,Net Banking,HDFC,Delhi,899.19,Failed,Not Applicable
+TXN100688,2026-12-21 07:00:51,CUST1120,Amazon,Wallet,Axis,Kolkata,16852.11,Success,Settled
+TXN100947,2026-12-21 07:19:23,CUST1236,BookMyShow,UPI,ICICI,Hyderabad,1281.63,Success,Settled
+TXN100800,2026-12-21 09:43:58,CUST1062,Myntra,UPI,SBI,Pune,431.43,Failed,Not Applicable
+TXN100406,2026-12-21 13:43:02,CUST1268,Ola,UPI,HDFC,Chennai,471.74,Success,Settled
+TXN100791,2026-12-21 15:31:14,CUST1251,BigBasket,UPI,HDFC,Hyderabad,1340.24,Success,Settled
+TXN100959,2026-12-21 19:29:50,CUST1165,Swiggy,UPI,ICICI,Kolkata,321.72,Success,Settled
+TXN100651,2026-12-22 08:43:51,CUST1078,Amazon,Wallet,SBI,Delhi,4817.83,Success,Settled
+TXN100370,2026-12-22 16:23:55,CUST1158,Myntra,Credit Card,ICICI,Hyderabad,1002.39,Success,Settled
+TXN101058,2026-12-23 04:54:47,CUST1027,Myntra,UPI,HDFC,Mumbai,1235.25,Success,Settled
+TXN100761,2026-12-23 05:33:37,CUST1300,Amazon,UPI,SBI,Jaipur,604.09,Failed,Not Applicable
+TXN100349,2026-12-23 07:14:48,CUST1062,Croma,Wallet,Axis,Bengaluru,23088.61,Success,Settled
+TXN101214,2026-12-23 08:11:28,CUST1280,Zomato,UPI,HDFC,Kolkata,329.44,Success,Settled
+TXN100597,2026-12-23 11:00:45,CUST1241,Myntra,Debit Card,PNB,Hyderabad,830.45,Success,Settled
+TXN100384,2026-12-24 02:22:02,CUST1047,Zomato,Wallet,Kotak,Mumbai,1262.73,Success,Settled
+TXN100081,2026-12-24 09:30:15,CUST1158,BigBasket,Debit Card,PNB,Jaipur,1250.35,Success,Settled
+TXN100119,2026-12-24 11:05:23,CUST1206,Reliance Digital,Credit Card,PNB,Mumbai,441.09,Pending,Unsettled
+TXN100120,2026-12-24 15:30:47,CUST1034,Uber,UPI,ICICI,Hyderabad,165.83,Success,Settled
+TXN100647,2026-12-24 16:55:35,CUST1090,Reliance Digital,Net Banking,Kotak,Mumbai,1016.56,Success,Settled
+TXN100601,2026-12-24 17:31:12,CUST1090,BookMyShow,UPI,PNB,Pune,1124.11,Success,Settled
+TXN101152,2026-12-24 20:02:58,CUST1261,IRCTC,UPI,SBI,Delhi,3910.93,Success,Settled
+TXN100675,2026-12-24 20:34:46,CUST1270,Amazon,Wallet,Kotak,Mumbai,126.81,Success,Settled
+TXN100982,2026-12-25 03:00:22,CUST1197,Flipkart,Net Banking,PNB,Mumbai,10158.18,Success,Settled
+TXN101170,2026-12-25 03:56:47,CUST1024,Swiggy,UPI,Axis,Chennai,446.38,Success,Settled
+TXN100676,2026-12-25 21:00:52,CUST1179,Zomato,UPI,PNB,Hyderabad,227.85,Success,Settled
+TXN100890,2026-12-26 00:59:01,CUST1217,IRCTC,UPI,Axis,Jaipur,36534.85,Failed,Not Applicable
+TXN100820,2026-12-26 01:30:26,CUST1013,Flipkart,Debit Card,PNB,Hyderabad,7199.54,Success,Settled
+TXN100819,2026-12-26 08:00:52,CUST1013,IRCTC,Net Banking,SBI,Chennai,2128.22,Success,Settled
+TXN101087,2026-12-26 16:24:55,CUST1166,BigBasket,Wallet,Kotak,Bengaluru,919.74,Success,Settled
+TXN100043,2026-12-26 19:06:11,CUST1154,Myntra,Debit Card,ICICI,Chennai,957.34,Success,Settled
+TXN100991,2026-12-26 19:43:27,CUST1072,Zomato,UPI,Axis,Bengaluru,145.79,Success,Settled
+TXN100314,2026-12-26 21:26:59,CUST1298,Flipkart,UPI,Kotak,Bengaluru,2982.99,Success,Settled
+TXN100888,2026-12-26 22:21:16,CUST1076,Myntra,UPI,Kotak,Kolkata,968.57,Success,Settled
+TXN100805,2026-12-26 23:56:57,CUST1180,Uber,Wallet,PNB,Pune,453.56,Success,Settled
+TXN101132,2026-12-27 13:13:59,CUST1278,Flipkart,UPI,ICICI,Chennai,863.77,Success,Settled
+TXN100626,2026-12-27 17:57:38,CUST1193,BookMyShow,Wallet,SBI,Delhi,118.61,Success,Settled
+TXN100316,2026-12-27 19:40:05,CUST1070,IRCTC,Wallet,Kotak,Mumbai,3888.48,Success,Unsettled
+TXN100771,2026-12-27 22:25:06,CUST1057,Uber,UPI,Kotak,Mumbai,1210.54,Pending,Unsettled
+TXN100721,2026-12-28 02:29:51,CUST1121,BigBasket,UPI,SBI,Bengaluru,493.28,Failed,Not Applicable
+TXN100466,2026-12-28 20:37:15,CUST1098,Amazon,Credit Card,PNB,Pune,2284.86,Success,Settled
+TXN100483,2026-12-28 21:31:19,CUST1088,IRCTC,UPI,HDFC,Hyderabad,14946.13,Success,Settled
+TXN100907,2026-12-28 22:24:33,CUST1194,BookMyShow,Net Banking,PNB,Chennai,1163.53,Success,Settled
+TXN101131,2026-12-29 01:38:15,CUST1266,Reliance Digital,UPI,SBI,Chennai,4961.74,Success,Settled
+TXN100797,2026-12-29 08:03:02,CUST1271,Swiggy,UPI,Axis,Jaipur,549.54,Success,Settled
+TXN100404,2026-12-29 15:48:08,CUST1149,Ola,Net Banking,ICICI,Bengaluru,970.92,Success,Settled
+TXN100506,2026-12-30 02:27:45,CUST1199,Amazon,Net Banking,Axis,Jaipur,183.98,Success,Settled
+TXN101019,2026-12-30 21:45:58,CUST1293,IRCTC,Credit Card,HDFC,Pune,32435.01,Success,Settled
+TXN101181,2026-12-30 22:28:22,CUST1243,Uber,Debit Card,PNB,Pune,914.51,Success,Settled
